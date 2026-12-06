@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="robots" content="{{ "noindex, nofollow" if noindex else "index, follow, max-image-preview:large" }}">
+  <link rel="canonical" href="{{ site.url }}{{ canonicalPath or ("/" if page.url == "/index.html" else page.url) }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ ogTitle or title }}">
+  <meta property="og:description" content="{{ ogDescription or description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ canonicalPath or ("/" if page.url == "/index.html" else page.url) }}">
+  <meta property="og:image" content="{{ site.url }}{{ ogImage or site.ogImage }}">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/images/CR-48x48-fav.webp">
+  <link rel="apple-touch-icon" href="/assets/images/CR-48x48-fav.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  {%- for css in pageCss %}
+  <link rel="stylesheet" href="/assets/css/{{ css }}">
+  {%- endfor %}
+  <script type="application/ld+json">{{ schema | dump | safe }}</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gtagId }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "{{ site.gtagId }}");
+  </script>
+</head>
+<body>
+  {% include "header.njk" %}
+  {{ content | safe }}
+  {% include "footer.njk" %}
+  <script src="/assets/js/script.js"></script>
+  <script src="/assets/js/tracking.js"></script>
+</body>
+</html>

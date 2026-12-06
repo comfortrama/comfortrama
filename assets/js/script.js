@@ -6,15 +6,6 @@ hamburger?.addEventListener('click', () => {
   hamburger.classList.toggle('active');
 });
 
-// Active nav link
-const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-document.querySelectorAll('nav a').forEach(link => {
-  const href = link.getAttribute('href');
-  if (href === currentPage || (currentPage === '' && href === 'index.html')) {
-    link.classList.add('active');
-  }
-});
-
 // ── Scroll Reveal ──
 const observer = new IntersectionObserver(entries => {
   entries.forEach((e, i) => {
@@ -74,3 +65,13 @@ style.textContent = `
   .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(7px,-6px); }
 `;
 document.head.appendChild(style);
+
+// ── Mobile dropdown toggle (Services / Locations) ──
+document.querySelectorAll(".nav-dropdown > a").forEach(link => {
+  link.addEventListener("click", function (e) {
+    if (window.innerWidth <= 900) {
+      e.preventDefault();
+      this.closest(".nav-dropdown").classList.toggle("open");
+    }
+  });
+});

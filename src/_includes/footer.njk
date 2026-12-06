@@ -1,0 +1,39 @@
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <img src="{{ site.logoIcon }}" alt="Comfortrama logo" class="footer-logo-img" style="height:60px;width:auto;margin-bottom:.75rem;" width="285" height="275">
+          <p class="footer-tagline">Your comfort is our priority.</p>
+          <p class="footer-cert">Licensed G2 Gas Technician · Fully Insured · TSSA Compliant</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            {%- for s in site.services %}
+            <li><a href="{{ s.url }}">{{ s.title }}</a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service Areas</h4>
+          <ul>
+            {%- for l in site.locations %}
+            <li><a href="{{ l.url }}">{{ l.title }}</a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            <p><i class="fas fa-map-marker-alt"></i> Ottawa, Ontario</p>
+            <p><i class="fas fa-phone-alt"></i> <a href="{{ site.phoneHref }}">{{ site.phone }}</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+            <p><i class="fas fa-clock"></i> {{ site.hours }}</p>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© {{ site.year }} Comfortrama Heating &amp; Cooling. All Rights Reserved. | <a href="/privacy-policy.html">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
