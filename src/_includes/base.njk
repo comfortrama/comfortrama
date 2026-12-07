@@ -26,6 +26,9 @@
   <link rel="stylesheet" href="/assets/css/{{ css }}">
   {%- endfor %}
   <script type="application/ld+json">{{ schema | dump | safe }}</script>
+  {%- for s in pageSchemas %}
+  <script type="application/ld+json">{{ s | dump | safe }}</script>
+  {%- endfor %}
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gtagId }}"></script>
   <script>
@@ -33,13 +36,20 @@
     function gtag() { dataLayer.push(arguments); }
     gtag("js", new Date());
     gtag("config", "{{ site.gtagId }}");
+    {%- if site.ga4Id %}
+    gtag("config", "{{ site.ga4Id }}");
+    {%- endif %}
   </script>
 </head>
 <body>
   {% include "header.njk" %}
   {{ content | safe }}
   {% include "footer.njk" %}
+  {%- if callBar %}
+  {% include "callbar.njk" %}
+  {%- endif %}
   <script src="/assets/js/script.js"></script>
   <script src="/assets/js/tracking.js"></script>
+  <script src="/assets/js/forms.js"></script>
 </body>
 </html>

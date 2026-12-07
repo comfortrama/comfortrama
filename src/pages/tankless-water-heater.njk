@@ -1,213 +1,211 @@
 ---
 layout: "base.njk"
-title: "Tankless Water Heater Installation & Service Ottawa | Comfortrama (613) 422-2939"
-description: "Tankless water heater installation, repair & maintenance in Ottawa. On-demand hot water, endless supply, lower energy bills. Licensed G2 technician. Call (613) 422-2939."
+title: "Tankless Water Heater Installation Ottawa | Comfortrama"
+description: "Tankless water heater installation and service in Ottawa, sized for cold winter water. Gas line, venting and flushing explained by licensed gas technicians."
 permalink: "/pages/tankless-water-heater.html"
+pageCss: ["article.css", "conversion.css"]
+callBar: true
+hero:
+  label: "Tankless Water Heaters"
+  h1: "Tankless Water Heater Installation in Ottawa"
+  text: "On-demand hot water, sized for Ottawa's coldest winter days, with the gas line, venting and drain done properly by licensed gas technicians."
+  cta: "Get My Quote"
+  issue: "Tankless water heater – installation"
+  crumbs:
+    - { name: "Home", url: "/" }
+    - { name: "Water Heating", url: "/pages/water-heating.html" }
+    - { name: "Tankless Water Heaters" }
+serviceName: "Tankless Water Heater Installation and Service"
+serviceType: "Tankless water heater installation"
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Water Heating", url: "/pages/water-heating.html" }
+  - { name: "Tankless Water Heaters", url: "/pages/tankless-water-heater.html" }
+faqHeading: "Tankless Water Heater Questions, Answered"
+faqs:
+  - q: "Will a tankless water heater really give me endless hot water?"
+    a: "It gives you continuous hot water for as long as it can keep up with the flow you are asking for. If you run more fixtures at once than the unit can heat, the temperature drops or the flow is limited. That is why sizing matters. A correctly sized unit handles the fixtures that normally run together, and in winter the water entering Ottawa homes is much colder, which reduces how much flow a given unit can heat."
+  - q: "Do I need to flush a tankless water heater?"
+    a: "Yes, periodically. Manufacturers call for flushing the heat exchanger to clear mineral scale, and installing isolation valves makes it quick. How often depends on your water. The City of Ottawa reports that its central supply is very soft, so scale builds slowly on city water, while well water and the City's harder well systems build scale faster and need more frequent flushing."
+  - q: "Will my tankless heater work in a power outage?"
+    a: "Not normally. Modern tankless units need electricity for the fan, controls and ignition, so they stop when the power goes out. If outages are a concern in your area, ask us about options such as a small backup power source for the unit or keeping a simple tank heater."
+  - q: "Does my gas line need upgrading for a tankless unit?"
+    a: "Often, yes. A tankless heater can draw several times more gas at full fire than a typical tank, and the existing gas line and meter must be able to supply it alongside your furnace and other appliances. We calculate the load and check the pipe size and length before quoting. Sometimes the existing line is fine, and sometimes a larger line is needed."
+  - q: "How long does a tankless water heater last?"
+    a: "Around 20 years is the figure commonly given for a well-maintained unit, which is longer than a typical tank. The real number depends on water quality, how often the heat exchanger is flushed and how hard the unit works."
+  - q: "Is tankless more efficient than a tank heater?"
+    a: "Yes, because it does not keep a tank of water hot around the clock. How much you actually save depends on how much hot water your household uses. The lower your usage, the larger the percentage saving, but a tankless unit costs more up front, so payback usually takes years, not months. Longer life and never running out of hot water are often the bigger reasons people choose it."
 ---
-<section class="page-hero" style="background:linear-gradient(120deg,#0a2240 0%,#1a4a7a 60%,#2271b1 100%);">
-    <div class="container">
-      <div class="page-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <i class="fas fa-chevron-right"></i>
-          <a href="/pages/water-heating.html">Water Heating</a>
-          <i class="fas fa-chevron-right"></i>
-          <span>Tankless Water Heaters</span>
-        </div>
-        <span class="section-label" style="color:rgba(255,255,255,.7);">Tankless Water Heaters</span>
-        <h1>Tankless Water Heater Installation & Service</h1>
-        <p>Never run out of hot water again. Comfortrama installs and services on-demand tankless water heaters — saving
-          space, energy, and money for Ottawa homeowners.</p>
-        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Get a Quote</a>
-          <a href="tel:6134222939" class="btn btn-white"><i class="fas fa-phone"></i> (613) 422-2939</a>
-        </div>
+{% include "service-hero.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Tankless Guide</span>
+      <h2>Is a tankless water heater right for your Ottawa home?</h2>
+      <p>A tankless water heater heats water only when you open a tap. There is no tank to run empty and no stored water to keep hot, so the unit can be small enough to hang on a wall. For the right home, that is a real upgrade. For the wrong one, it is an expensive disappointment. The difference usually comes down to three things: how the unit is sized, whether the gas line and venting can support it, and how it is looked after afterwards.</p>
+      <div class="quick-answer">
+        <strong>Quick answer</strong>
+        Tankless is a good fit if you have a larger household, want to free up space, plan to stay in the home for years and are willing to pay more up front. Make sure the installer sizes it for cold January water, checks your gas line capacity and tells you what maintenance it will need.
       </div>
+
+      <h2 style="margin-top:2.5rem;">Why Ottawa winters change how a tankless unit performs</h2>
+      <p>Every tankless heater is rated at a particular temperature rise. That is the difference between the cold water coming in and the hot water you want coming out. The bigger the rise, the more heat the unit has to add to every litre, and the less flow it can deliver.</p>
+      <p>Ottawa's water comes from the Ottawa River, and in deep winter the water arriving at your house can be only a few degrees above freezing. Here is an illustrative example. Two showers running at once use about 4 gallons per minute. To heat that flow to a comfortable 49 degrees C (120 degrees F):</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Season</th><th>Incoming water</th><th>Temperature rise</th><th>Heat needed for 4 gal/min</th></tr></thead>
+          <tbody>
+            <tr><td>Summer</td><td>about 18 C (65 F)</td><td>about 55 F</td><td>about 110,000 BTU/h</td></tr>
+            <tr><td>Deep winter</td><td>about 3 C (38 F)</td><td>about 82 F</td><td>about 164,000 BTU/h</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">Illustrative calculation: flow in gallons per minute x 500 x temperature rise in F. Real units are less than 100 percent efficient, so the gas input is higher.</p>
+      <p>That is nearly 50 percent more heat for the same two showers. A unit that is comfortable in summer can run out of capacity in January. This is the single biggest sizing mistake we see with tankless installations anywhere in cold climates. We size for your coldest water and your busiest realistic moment, not for the brochure's headline flow number.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section style="padding:3rem 0;background:white;">
-    <div class="container">
-      <div style="max-width:780px;margin:0 auto;text-align:center;" class="fade-in">
-        <span class="section-label">On-Demand Hot Water</span>
-        <h2>Endless Hot Water. Lower Energy Bills.</h2>
-        <p style="margin-top:.75rem;font-size:1.05rem;">Unlike traditional tank water heaters that keep a large
-          reservoir hot around the clock, tankless units heat water only when you need it. The result: endless hot water
-          on demand, 15–25% lower energy costs, and a unit that lasts 20+ years — nearly twice as long as a conventional
-          tank.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="service-detail">
-    <div class="container">
-
-      <div class="service-type-card">
-        <div>
-          <span class="section-label">New Installation</span>
-          <h2>Tankless Water Heater Installation</h2>
-          <p>Whether you're replacing a tank unit or upgrading a new build, Comfortrama handles the full installation —
-            proper sizing, gas line connections, venting, and commissioning. We ensure your system is set up for peak
-            performance from day one.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Proper sizing for your home's demand</li>
-            <li><i class="fas fa-check-circle"></i> Natural gas & propane models</li>
-            <li><i class="fas fa-check-circle"></i> All major brands: Navien, Rinnai, Noritz, Rheem</li>
-            <li><i class="fas fa-check-circle"></i> Gas line sizing & connection included</li>
-            <li><i class="fas fa-check-circle"></i> Proper venting & condensate drainage</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Get a
-              Quote</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/tankless.webp" alt="Tankless water heater installation Ottawa">
+<section class="service-detail">
+  <div class="container">
+    <div class="service-type-card">
+      <div>
+        <span class="section-label">What We Do</span>
+        <h2>Tankless Water Heater Services</h2>
+        <p>We install and service tankless units from brands including Navien, Rinnai and Rheem, and we handle the gas and venting work that comes with them.</p>
+        <ul class="service-list">
+          <li><i class="fas fa-check-circle"></i> New tankless installation and tank-to-tankless upgrades</li>
+          <li><i class="fas fa-check-circle"></i> Gas line sizing and upgrades</li>
+          <li><i class="fas fa-check-circle"></i> Venting and condensate drain installation</li>
+          <li><i class="fas fa-check-circle"></i> Isolation valves for easy flushing</li>
+          <li><i class="fas fa-check-circle"></i> Annual flushing and descaling</li>
+          <li><i class="fas fa-check-circle"></i> Error-code diagnosis and repair</li>
+        </ul>
+        <div class="type-btns">
+          <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Service</a>
+          <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
         </div>
       </div>
-
-      <div class="service-type-card reverse">
-        <div>
-          <span class="section-label">Repair & Diagnostics</span>
-          <h2>Tankless Water Heater Repair</h2>
-          <p>Error codes, no hot water, fluctuating temperatures, or ignition issues — our licensed technicians diagnose
-            and repair all major tankless brands quickly and accurately.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Error code diagnosis (Navien, Rinnai, Noritz, etc.)</li>
-            <li><i class="fas fa-check-circle"></i> Ignition & flame sensor issues</li>
-            <li><i class="fas fa-check-circle"></i> Flow sensor & pressure relief valve repair</li>
-            <li><i class="fas fa-check-circle"></i> Heat exchanger descaling & flushing</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book
-              Repair</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/tankless.webp" alt="Tankless water heater repair Ottawa">
-        </div>
-      </div>
-
-      <div class="service-type-card">
-        <div>
-          <span class="section-label">Annual Service</span>
-          <h2>Tankless Maintenance & Descaling</h2>
-          <p>Ottawa's hard water causes mineral buildup inside tankless heat exchangers over time. Annual descaling
-            (flushing with a descaling solution) is essential to maintain efficiency and prevent premature failure.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Full system flush & descaling</li>
-            <li><i class="fas fa-check-circle"></i> Filter & inlet screen cleaning</li>
-            <li><i class="fas fa-check-circle"></i> Venting & combustion air inspection</li>
-            <li><i class="fas fa-check-circle"></i> Performance & temperature verification</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book
-              Maintenance</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/tankless.webp" alt="Tankless water heater maintenance Ottawa">
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <div class="stats-strip">
-    <div class="container">
-      <div class="stats-row">
-        <div class="stat-item fade-in">
-          <div class="stat-num">15<span>+</span></div>
-          <div class="stat-label">Years in Ottawa</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">20<span>+</span></div>
-          <div class="stat-label">Year Lifespan</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">5<span>★</span></div>
-          <div class="stat-label">Google Rating</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">25<span>%</span></div>
-          <div class="stat-label">Energy Savings</div>
-        </div>
+      <div class="service-type-img">
+        <img src="/assets/images/tankless.webp" alt="Two wall-mounted Rinnai tankless water heaters with PVC venting, gas line and copper piping" loading="lazy">
       </div>
     </div>
   </div>
+</section>
 
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">FAQ</span>
-        <h2>Tankless Water Heater Questions, Answered</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q">How much does a tankless water heater cost in Ottawa? <i
-              class="fas fa-plus"></i></button>
-          <div class="faq-a">Installed cost typically ranges from $2,500–$4,500 depending on the unit and any gas line
-            or venting modifications required. We provide free, detailed quotes with no obligation.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Is a tankless water heater worth it? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">For most Ottawa homeowners, yes. They last 20+ years versus 10–12 for tanks, use 15–25%
-            less energy, provide endless hot water, and take up far less space. The upfront cost is higher but pays back
-            over time.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">What size tankless unit do I need? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Sizing depends on your household's peak demand — number of bathrooms, simultaneous hot
-            water uses, and incoming water temperature. We size every system properly before recommending equipment.
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">How often should a tankless water heater be serviced? <i
-              class="fas fa-plus"></i></button>
-          <div class="faq-a">Annual maintenance is recommended, including a descaling flush. Ottawa's moderately hard
-            water makes this especially important to prevent heat exchanger buildup and maintain efficiency.</div>
-        </div>
-      </div>
+{% set ctaTitle = "Want it sized for January water?" %}{% set ctaText = "We size for your coldest water and busiest hour, then quote in writing." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Gas and Venting</span>
+      <h2>The gas line and venting: where most of the cost and risk sits</h2>
+      <h3>Gas supply</h3>
+      <p>A typical residential tank burns around 40,000 BTU per hour. A whole-home tankless unit can draw 150,000 to 199,000 BTU per hour or more when it fires at full capacity. Your gas piping and meter have to supply that without starving the furnace or other appliances, which means the pipe has to be the right diameter for its length. Many replacements need a larger gas line, and that can be a significant part of the quote. We work it out before we price the job, so there are no surprises on the day.</p>
+      <h3>Venting and condensate</h3>
+      <p>Condensing tankless units, which are the high-efficiency models at 95 percent or better, extract so much heat that the exhaust is cool enough to vent through plastic pipe. They need a vent run to the outside and a condensate drain, since the water they produce is slightly acidic. A neutralizer is commonly added. Non-condensing units are less efficient and use stainless steel venting. Moving from a chimney-vented tank to either type nearly always means new venting.</p>
+      <p>Winter adds one more consideration. The vent termination outside must be kept clear of snow and ice, and it needs to sit where drifts will not bury it. Enbridge Gas advises homeowners to clear snow and ice from the gas meter and appliance exhaust vents, and a tankless heater's vent is no exception.</p>
+      <h3>Electricity and outages</h3>
+      <p>Tankless heaters need electrical power for the fan and controls, so they do not run in a power outage. Ottawa has had extended outages after severe storms. If that is a worry for your household, tell us. There are options, including a backup power arrangement or choosing a different type of heater.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="service-area-section">
-    <div class="container">
-      <div class="area-layout">
-        <div>
-          <div class="section-header fade-in">
-            <span class="section-label">Where We Work</span>
-            <h2>Tankless Water Heater Service Across Ottawa</h2>
-          </div>
-          <div class="area-cities">
-            <span class="area-city"><i class="fas fa-map-pin"></i> Ottawa</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Orléans</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Kanata</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Nepean</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Barrhaven</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Stittsville</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Gloucester</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Manotick</span>
-          </div>
-        </div>
-        <div class="area-map fade-in">
-          <img src="/assets/images/OTTAWA-MAP.webp" alt="Tankless water heater service area Ottawa">
-        </div>
-      </div>
+{% set ctaTitle = "Ready for a tankless quote?" %}{% set ctaText = "We check your gas line and venting first, so there are no surprises." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Maintenance</span>
+      <h2>Keeping a tankless heater running for years</h2>
+      <p>The heat exchanger in a tankless unit is where scale does its damage. Minerals bake onto the surface, reduce heat transfer and eventually restrict flow. The remedy is a periodic flush with a descaling solution, and it is much easier if isolation valves were fitted at installation.</p>
+      <p>How often you need to do this depends on your water. The City of Ottawa reports that its central supply is very soft, at around 30 mg/L, so on city water scale accumulates slowly. If your home is served by one of the City's municipal well systems, which the City reports at 200 to 350 mg/L, or by a private well, expect scale to build faster, and a water softener ahead of the heater is worth discussing. We will look at your water and give you a realistic schedule.</p>
+      <p>Other upkeep is small. The inlet screen should be cleaned, the condensate drain checked, the venting inspected and the gas connections tested. Letting a unit go years without any of this is the main reason tankless heaters fail early.</p>
+      <h3>Common tankless complaints, and what causes them</h3>
+      <ul>
+        <li><strong>Cold water sandwich.</strong> A brief burst of cold water between two hot ones. A normal feature of on-demand heating. Can be reduced with a small buffer tank or recirculation.</li>
+        <li><strong>Long wait for hot water.</strong> Distance from the heater to the fixture. A recirculation pump or relocating the unit can help.</li>
+        <li><strong>Unit will not fire at low flow.</strong> Many units need a minimum flow before they ignite, so a barely open tap may not trigger them.</li>
+        <li><strong>Error codes.</strong> Usually scale, venting, ignition or gas supply. A technician can diagnose these quickly.</li>
+      </ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <div class="cta-band">
-    <div class="container">
-      <h2>Ready to Go Tankless?</h2>
-      <p>Get a free quote and start saving on your hot water costs.</p>
-      <div class="cta-btns">
-        <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Get a Free Quote</a>
-        <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i
-            class="fas fa-phone"></i> (613) 422-2939</a>
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Cost</span>
+      <h2>What a tankless installation costs</h2>
+      <p>The price varies far more than for a tank replacement, because the gas line and venting can change the scope so much. Published Canadian cost guides from 2026 give these typical installed ranges for gas tankless units:</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Scenario</th><th>Typical installed cost</th></tr></thead>
+          <tbody>
+            <tr><td>Replacing an existing gas tank, with compatible venting</td><td>$2,800 to $4,500</td></tr>
+            <tr><td>Condensing unit needing new PVC venting</td><td>$4,000 to $6,500</td></tr>
+            <tr><td>Gas line upgrade required</td><td>$5,000 to $10,000</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="source-note">Source: HomeStars Tankless Water Heater Cost in Canada: 2026 Guide. Your price depends on your home. We quote in writing after seeing your gas line, venting and layout.</p>
+      <p>Ontario's Home Renovation Savings program lists up to $500 for ENERGY STAR certified heat pump water heaters replacing a natural gas unit, with a home energy assessment first. We do not currently see a rebate listed for gas tankless units, but check saveonenergy.ca before you buy in case that has changed.</p>
+      <p>If you are not sure whether tankless is worth the extra cost, our main <a href="/pages/water-heating.html">water heater guide</a> compares the options, and our <a href="/pages/water-heater.html">tank water heater page</a> explains when a standard tank is the more sensible choice. Tankless is not automatically better. For a one or two-person household with low usage, a good tank unit is often the better value.</p>
+    </div>
+  </div>
+</section>
+
+{% include "faq.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <h2>Related services</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/pages/water-heating.html"><strong>Water Heater Guide</strong>Tank vs tankless, repair vs replace, rental contracts. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/pages/water-heater.html"><strong>Tank Water Heaters</strong>Sizing, venting and maintenance for storage tanks. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/pages/gas-lines.html"><strong>Gas Lines</strong>Upgrading gas piping for higher-demand appliances. <span>Read more &rarr;</span></a>
       </div>
     </div>
   </div>
+</section>
+
+<section class="service-area-section">
+  <div class="container">
+    <div class="area-layout">
+      <div>
+        <div class="section-header">
+          <span class="section-label">Where We Work</span>
+          <h2>Tankless Installation Across Ottawa</h2>
+        </div>
+        <div class="area-cities">
+          <a class="area-city" href="/locations/ottawa.html"><i class="fas fa-map-pin"></i> Ottawa</a>
+          <a class="area-city" href="/locations/orleans.html"><i class="fas fa-map-pin"></i> Orléans</a>
+          <a class="area-city" href="/locations/kanata.html"><i class="fas fa-map-pin"></i> Kanata</a>
+          <a class="area-city" href="/locations/nepean.html"><i class="fas fa-map-pin"></i> Nepean</a>
+          <a class="area-city" href="/locations/barrhaven.html"><i class="fas fa-map-pin"></i> Barrhaven</a>
+          <a class="area-city" href="/locations/stittsville.html"><i class="fas fa-map-pin"></i> Stittsville</a>
+          <a class="area-city" href="/locations/gloucester.html"><i class="fas fa-map-pin"></i> Gloucester</a>
+          <a class="area-city" href="/locations/manotick.html"><i class="fas fa-map-pin"></i> Manotick</a>
+        </div>
+      </div>
+      <div class="area-map">
+        <img src="/assets/images/OTTAWA-MAP.webp" alt="Map of Ottawa neighbourhoods served for tankless water heater installation" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Ready to Go Tankless?</h2>
+    <p>Get a sized, written quote for a tankless water heater anywhere in Ottawa.</p>
+    <div class="cta-btns">
+      <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book a Consultation</a>
+      <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i class="fas fa-phone"></i> (613) 422-2939</a>
+    </div>
+  </div>
+</div>
