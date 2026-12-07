@@ -1,255 +1,299 @@
 ---
 layout: "base.njk"
-title: "Water Heater Installation & Repair Ottawa | Tank & Tankless | Comfortrama (613) 422-2939"
-description: "Ottawa water heater experts. Tank and tankless water heater installation, repair, and replacement. Licensed G2 technician. Fast service. Call (613) 422-2939."
+title: "Water Heater Installation & Repair Ottawa | Comfortrama"
+description: "Water heater installation, repair and replacement across Ottawa by licensed gas technicians. Tank and tankless, rental buyout help, written quotes."
 permalink: "/pages/water-heating.html"
+pageCss: ["article.css", "conversion.css"]
+callBar: true
+hero:
+  label: "Water Heating Services"
+  h1: "Water Heater Installation, Repair & Replacement in Ottawa"
+  text: "No hot water is a problem you want solved quickly and correctly. We install, repair and replace tank and tankless water heaters across Ottawa, and give you a written price before work starts."
+  cta: "Get My Quote"
+  crumbs:
+    - { name: "Home", url: "/" }
+    - { name: "Water Heating" }
+serviceName: "Water Heater Installation, Repair and Replacement"
+serviceType: "Water heater installation"
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Water Heating", url: "/pages/water-heating.html" }
+faqHeading: "Water Heater Questions, Answered"
+faqs:
+  - q: "How do I know if my water heater needs repair or replacement?"
+    a: "Age and where the problem is matter most. A tank that is leaking from the body of the tank cannot be repaired and needs replacing. Tanks that are around 10 years old or more and failing repeatedly are usually better replaced than repaired. A failed thermostat, gas valve, igniter or thermocouple on a younger unit is normally a sensible repair. If a repair quote reaches roughly half the price of a new installed unit, replacement is usually the better value."
+  - q: "How long does a water heater replacement take?"
+    a: "A like-for-like gas tank swap commonly takes a few hours. Moving from a tank to a tankless unit takes longer, often most of a day, because of the venting, gas piping and water connections involved. The old unit is drained and removed, the new one is connected, the gas connections are leak-tested and the venting is checked before we leave."
+  - q: "Is a tankless water heater worth it in Ottawa?"
+    a: "It can be, especially for larger households, homes that run out of hot water, or anyone short on floor space. The catch in Ottawa is winter: the water entering your home is very cold, so the unit has to work harder and delivers less flow at a given temperature than it would in summer. A tankless unit must be sized for the coldest water of the year, not the average. It also costs more upfront and may need a larger gas line."
+  - q: "Do you help with rental water heater buyouts?"
+    a: "Yes. If you are renting your water heater, we can go over your options: what the rental company says it will charge to buy the unit out, whether replacing it with an owned unit saves money, and what the switchover involves. Ask your rental company for the buyout amount in writing first so you can compare real numbers."
+  - q: "Do I need a licensed gas technician to install a gas water heater in Ontario?"
+    a: "Yes. In Ontario only TSSA-registered fuel contractors and individuals holding the right gas technician certificate may legally work on fuel-fired appliances. You can check a contractor on TSSA's Authorized Heating Fuel Contractors lookup before you hire anyone."
+  - q: "My water heater smells like gas. What should I do?"
+    a: "Leave the house right away and call 911 or the Enbridge Gas 24-hour emergency line at 1-866-763-5427 from a safe distance. Do not use switches, phones or anything that could spark inside the home. Once the leak is dealt with, call a licensed technician to inspect the appliance before using it again."
+  - q: "Is Ottawa water hard or soft, and does it affect my water heater?"
+    a: "It depends on where you live. According to the City of Ottawa, the central water supply is very soft at about 30 mg/L total hardness. Homes on the City's municipal well systems, such as Carp, Richmond, Munster, Greely and Vars, or on private wells, usually have much harder water, with the City reporting 200 to 350 mg/L for those systems. Hard water builds scale on heating surfaces, which matters most for tankless units and for tank sediment."
+  - q: "Are there rebates for a new water heater in Ontario?"
+    a: "Ontario's Home Renovation Savings program, delivered by Enbridge Gas and Save on Energy, currently lists up to $500 for an ENERGY STAR certified heat pump water heater that replaces a natural gas unit, and it requires a home energy assessment first. We do not see a rebate listed for conventional gas tank or tankless units at the moment, but programs change, so check saveonenergy.ca before you buy."
+  - q: "What size water heater does my household need?"
+    a: "For a tank, a 40-gallon unit often suits one to three people and a 50 to 60-gallon unit suits families of four or more. Homes with large soaker tubs, multiple showers running together or a lot of laundry may need a bigger tank or a tankless unit sized by flow rate. We size based on your actual fixtures and habits, not just the number of people."
 ---
-<section class="page-hero" style="background:linear-gradient(120deg,#0c1d50 0%,#1a3a8f 60%,#2d3e7a 100%);">
-    <div class="container">
-      <div class="page-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <i class="fas fa-chevron-right"></i>
-          <span>Water Heating</span>
+{% include "service-hero.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Ottawa Hot Water Guide</span>
+      <h2>Choosing, repairing or replacing a water heater in Ottawa</h2>
+      <p>A water heater is one of those appliances you ignore until it fails, usually on a cold morning with a house full of people. Most of the stress comes from having to make a fast decision about something you have never shopped for. This page is meant to make that decision easier. It explains how the main types of water heater differ, what Ottawa's water and winters mean for each, how to tell a repair from a replacement, what Ontario's rules say about rental heaters, and what a proper installation includes.</p>
+      <p>Everything here applies to homes across Ottawa, from older bungalows in Nepean and Gloucester to newer builds in Kanata, Barrhaven and Stittsville. If you would rather talk it through, call <a href="tel:6134222939">(613) 422-2939</a> and we will help you work out what makes sense for your home.</p>
+      <div class="quick-answer">
+        <strong>The short version</strong>
+        A standard gas tank is the lowest-cost way to replace a failed heater and suits most homes. A tankless unit costs more up front but never runs out of hot water and frees up floor space, as long as it is sized for Ottawa's coldest winter water and the gas line and venting can support it. If your current heater is leaking from the tank itself, it needs replacing, not repairing.
+      </div>
+
+      <h2 style="margin-top:2.5rem;">The main types of water heater, compared</h2>
+      <p>Most Ottawa homes use natural gas for water heating, and there are a few different kinds of gas and electric units. The right one depends on your venting, your gas supply and how much hot water your household uses.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Type</th><th>Best for</th><th>Things to know</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Standard gas tank</strong> (vents up a chimney or flue)</td><td>Straightforward like-for-like replacement where the existing venting is in good shape</td><td>Lowest upfront cost. Chimney or flue condition and sizing must be checked, especially if other appliances were changed.</td></tr>
+            <tr><td><strong>Power-vent or direct-vent gas tank</strong></td><td>Homes with no usable chimney, or where the heater sits far from an exterior wall flue</td><td>Vents through a wall or roof with plastic pipe. Needs electrical power for the blower. Slightly more costly to install.</td></tr>
+            <tr><td><strong>Gas tankless (on demand)</strong></td><td>Larger households, tight utility rooms, long-term ownership</td><td>Heats water only as it flows. Needs adequate gas supply, correct venting and a unit sized for winter incoming water temperature.</td></tr>
+            <tr><td><strong>Electric tank</strong></td><td>Homes without a gas supply, or where gas is not practical</td><td>Simple installation. Operating cost depends on electricity rates and household usage.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We install gas and electric tank units and tankless systems from brands including Rheem, Rinnai and Navien. Each type has its own page with more detail: see our guide to <a href="/pages/water-heater.html">tank water heaters</a> and our guide to <a href="/pages/tankless-water-heater.html">tankless water heaters</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+    <div class="service-type-card">
+      <div>
+        <span class="section-label">Traditional Storage</span>
+        <h2>Tank Water Heaters</h2>
+        <p>Storage tanks keep a reserve of heated water ready to use. They are the simplest and least expensive option to buy and install, and they work with the gas supply most homes already have. A good installation includes proper venting, a correct temperature setting and a safe discharge for the pressure relief valve.</p>
+        <ul class="service-list">
+          <li><i class="fas fa-check-circle"></i> Gas and electric tank installation</li>
+          <li><i class="fas fa-check-circle"></i> Replacement of aging or failed units</li>
+          <li><i class="fas fa-check-circle"></i> Repair and diagnostics</li>
+          <li><i class="fas fa-check-circle"></i> 40, 50 and 60-gallon options</li>
+        </ul>
+        <div class="type-btns">
+          <a href="/pages/water-heater.html" class="btn btn-primary">Tank Water Heater Guide</a>
+          <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
         </div>
-        <span class="section-label" style="color:rgba(255,255,255,.7);">Water Heating Services</span>
-        <h1>Water Heater Installation, Repair & Replacement</h1>
-        <p>Running out of hot water isn't just inconvenient — it's disruptive. Comfortrama ensures your hot water supply
-          is reliable, efficient, and ready on demand.</p>
-        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Service</a>
-          <a href="tel:6134222939" class="btn btn-white"><i class="fas fa-phone"></i> (613) 422-2939</a>
-        </div>
+      </div>
+      <div class="service-type-img">
+        <img src="/assets/images/tank.jpg" alt="Insulated storage tank water heater with copper piping, expansion tank and shut-off valves in a mechanical room" loading="lazy">
       </div>
     </div>
-  </section>
 
-  
-  <section style="padding:3rem 0;background:white;">
-    <div class="container">
-      <div style="max-width:780px;margin:0 auto;text-align:center;" class="fade-in">
-        <span class="section-label">Hot Water On Demand</span>
-        <h2>Reliable Hot Water for Ottawa Homes</h2>
-        <p style="margin-top:.75rem;font-size:1.05rem;">Whether you need a traditional tank heater or a modern tankless
-          system, Comfortrama has the expertise to install, repair, or replace your water heater quickly and
-          professionally. We carry and install leading brands including Rheem, Rinnai, and Navien.</p>
-      </div>
-    </div>
-  </section>
-
-  
-  <section class="service-detail">
-    <div class="container">
-
-      
-      <div class="service-type-card">
-        <div>
-          <span class="section-label">Traditional Storage</span>
-          <h2>Tank Water Heaters</h2>
-          <p>Traditional storage tank water heaters are a reliable, cost-effective solution for most Ottawa homes. They
-            store and heat a large volume of water so it's always ready when you need it. We install both gas and
-            electric models from top brands.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Gas & Electric Tank Installation</li>
-            <li><i class="fas fa-check-circle"></i> Replacement of Aging or Failed Units</li>
-            <li><i class="fas fa-check-circle"></i> Repair & Diagnostics</li>
-            <li><i class="fas fa-check-circle"></i> 40, 50, and 60-gallon options available</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Get a
-              Quote</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/tank.jpg" alt="Tank water heater installation Ottawa">
+    <div class="service-type-card reverse">
+      <div>
+        <span class="section-label">On-Demand Hot Water</span>
+        <h2>Tankless Water Heaters</h2>
+        <p>Tankless units heat water as it flows, so there is no tank to run empty and no standby heat loss. They take up far less space and can last longer than a tank when they are maintained. They also demand more of your gas line and venting, and they need to be sized carefully for cold Ottawa winters.</p>
+        <ul class="service-list">
+          <li><i class="fas fa-check-circle"></i> Navien, Rinnai and Rheem installation</li>
+          <li><i class="fas fa-check-circle"></i> Tank-to-tankless upgrades</li>
+          <li><i class="fas fa-check-circle"></i> Annual flushing and maintenance</li>
+          <li><i class="fas fa-check-circle"></i> Repair and troubleshooting</li>
+        </ul>
+        <div class="type-btns">
+          <a href="/pages/tankless-water-heater.html" class="btn btn-primary">Tankless Water Heater Guide</a>
+          <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
         </div>
       </div>
-
-      
-      <div class="service-type-card reverse">
-        <div>
-          <span class="section-label">On-Demand Hot Water</span>
-          <h2>Tankless Water Heaters</h2>
-          <p>Tankless (on-demand) water heaters heat water only when you need it, eliminating standby heat loss and
-            delivering endless hot water. They take up less space and can last up to 20 years with proper maintenance.
-          </p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Navien, Rinnai & Rheem Installation</li>
-            <li><i class="fas fa-check-circle"></i> Upgrade from Tank to Tankless</li>
-            <li><i class="fas fa-check-circle"></i> Annual Descaling & Maintenance</li>
-            <li><i class="fas fa-check-circle"></i> Repair & Troubleshooting</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Get a
-              Quote</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/tankless.webp" alt="Tankless water heater Ottawa">
-        </div>
-      </div>
-
-      
-      <div class="service-type-card">
-        <div>
-          <span class="section-label">Fast Fixes</span>
-          <h2>Water Heater Repair & Troubleshooting</h2>
-          <p>No hot water, strange noises, rusty water, or a leaking tank? Our technicians diagnose and fix water heater
-            problems fast. We stock common parts and can often complete repairs same-day.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Pilot light & ignition problems</li>
-            <li><i class="fas fa-check-circle"></i> Thermostat & temperature issues</li>
-            <li><i class="fas fa-check-circle"></i> Anode rod replacement</li>
-            <li><i class="fas fa-check-circle"></i> Leak detection & repair</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book
-              Repair</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/tank.jpg" alt="Water heater repair Ottawa">
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  
-  <section style="padding:4rem 0;background:var(--light);">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">Help Me Decide</span>
-        <h2>Tank vs. Tankless — Which is Right for You?</h2>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:860px;margin:0 auto;">
-        <div class="service-card fade-in">
-          <div class="card-icon"><i class="fas fa-box"></i></div>
-          <h3>Tank Water Heater</h3>
-          <ul class="service-list" style="margin-top:.75rem;">
-            <li><i class="fas fa-check-circle"></i> Lower upfront cost</li>
-            <li><i class="fas fa-check-circle"></i> Simple to install & maintain</li>
-            <li><i class="fas fa-check-circle"></i> Works with existing gas lines</li>
-            <li><i class="fas fa-times-circle" style="color:#e55;"></i> Higher standby energy loss</li>
-            <li><i class="fas fa-times-circle" style="color:#e55;"></i> 10–15 year lifespan</li>
-          </ul>
-        </div>
-        <div class="service-card fade-in">
-          <div class="card-icon"><i class="fas fa-bolt"></i></div>
-          <h3>Tankless Water Heater</h3>
-          <ul class="service-list" style="margin-top:.75rem;">
-            <li><i class="fas fa-check-circle"></i> Endless hot water</li>
-            <li><i class="fas fa-check-circle"></i> Up to 30% more energy efficient</li>
-            <li><i class="fas fa-check-circle"></i> Compact — saves space</li>
-            <li><i class="fas fa-check-circle"></i> 20+ year lifespan</li>
-            <li><i class="fas fa-times-circle" style="color:#e55;"></i> Higher upfront cost</li>
-          </ul>
-        </div>
-      </div>
-      <p style="text-align:center;margin-top:1.5rem;font-size:.95rem;">Not sure which is right for your home? <a
-          href="/#contact" style="color:var(--orange);font-weight:700;">Contact us for a free
-          consultation.</a></p>
-    </div>
-  </section>
-
-  
-  <div class="stats-strip">
-    <div class="container">
-      <div class="stats-row">
-        <div class="stat-item fade-in">
-          <div class="stat-num">15<span>+</span></div>
-          <div class="stat-label">Years in Ottawa</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">200<span>+</span></div>
-          <div class="stat-label">Water Heaters Installed</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">5<span>★</span></div>
-          <div class="stat-label">Google Rating</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">24<span>h</span></div>
-          <div class="stat-label">Response Time</div>
-        </div>
+      <div class="service-type-img">
+        <img src="/assets/images/tankless.webp" alt="Two wall-mounted Rinnai tankless water heaters with PVC venting, gas line and copper piping" loading="lazy">
       </div>
     </div>
   </div>
+</section>
 
-  
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">FAQ</span>
-        <h2>Water Heater Questions, Answered</h2>
+{% set ctaTitle = "Not sure which type suits your home?" %}{% set ctaText = "Tell us about your house and we will recommend one, with a written price." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Local Conditions</span>
+      <h2>What Ottawa's water and winters mean for your water heater</h2>
+      <p>Two local facts affect how any water heater performs: how hard your water is, and how cold it is when it reaches your home. Most national guides gloss over both. In Ottawa they make a real difference.</p>
+
+      <h3>Water hardness depends on where you live</h3>
+      <p>Hardness is the amount of dissolved calcium and magnesium in the water. It matters because those minerals form scale on heating surfaces, which wastes energy and shortens the life of heat exchangers and elements. According to the City of Ottawa, the central water supply that serves most of the city is very soft, at about 30 mg/L of total hardness. That is roughly 2.5 grains per gallon, which is low. The City's own test results at the Lemieux Island plant also show a negative Langelier index, which describes water that does not tend to leave scale behind.</p>
+      <p>The picture changes in areas served by the City's well systems. The City publishes these hardness figures:</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Water system</th><th>Hardness (mg/L)</th><th>City's description</th></tr></thead>
+          <tbody>
+            <tr><td>Ottawa central supply</td><td>30</td><td>Very soft</td></tr>
+            <tr><td>Carp well system</td><td>200</td><td>Moderate</td></tr>
+            <tr><td>Vars well system</td><td>200</td><td>Moderate</td></tr>
+            <tr><td>Richmond West and Munster well systems</td><td>285</td><td>Moderate</td></tr>
+            <tr><td>Kings Park (Richmond) and Shadow Ridge (Greely) well systems</td><td>350</td><td>Hard</td></tr>
+          </tbody>
+        </table>
       </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q">How do I know if I need to replace my water heater? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Signs it's time to replace: the unit is 10+ years old, you're running out of hot water
-            frequently, you see rust-coloured water, or the unit is leaking. Give us a call and we can assess whether
-            repair or replacement makes more sense.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Is a tankless water heater really better than a standard tank? <i
-              class="fas fa-plus"></i></button>
-          <div class="faq-a">Tankless heaters offer endless hot water and are significantly more energy-efficient over
-            time. However, they cost more upfront. For large households or those who want long-term savings, tankless is
-            often the better investment.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">How long does water heater installation take? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">A standard tank replacement typically takes 2–3 hours. A new tankless installation can take
-            3–5 hours depending on whether new gas lines or venting are required.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Do you handle rental water heater buyouts? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Yes. Many Ottawa homeowners are still renting water heaters on contracts. We can help you
-            buy out your existing unit and replace it with an owned system, saving you money every month.</div>
-        </div>
-      </div>
+      <p class="source-note">Source: City of Ottawa, Drinking Water Frequently Asked Questions. Private wells vary by property.</p>
+      <p>What does this mean in practice? If your home is on the central supply, scale is less of a concern, and a tankless unit needs a lighter maintenance routine than it would in many other Ontario cities. If your home is on a municipal well system or a private well, you should expect more mineral buildup. In that case, regular tank flushing, tankless descaling and possibly a water softener upstream of the heater are worth discussing. If you are not sure which supply you are on, ask us. It changes the maintenance advice we give you.</p>
+
+      <h3>Cold incoming water changes the sizing maths</h3>
+      <p>Ottawa's supply comes from the Ottawa River, and in a cold winter the water entering your house can be only a few degrees above freezing. That matters most for tankless heaters. A tankless unit's rated flow is based on a specific temperature rise, the difference between the incoming water temperature and the temperature you want. The colder the incoming water, the larger that rise, and the less hot water the unit can deliver per minute. A unit that handles two showers comfortably in July may struggle with the same demand in January.</p>
+      <p>That is why we size tankless units for the coldest water of the year and for the number of fixtures likely to run at once, not for an average day. Tank heaters are less sensitive to this, because they work from a stored reserve, but a cold winter also lengthens how long a tank takes to recover after a heavy use period.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  
-  <section class="service-area-section">
-    <div class="container">
-      <div class="area-layout">
-        <div>
-          <div class="section-header fade-in">
-            <span class="section-label">Where We Work</span>
-            <h2>Water Heater Services Across Ottawa</h2>
-          </div>
-          <div class="area-cities">
-            <span class="area-city"><i class="fas fa-map-pin"></i> Ottawa</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Orléans</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Kanata</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Nepean</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Barrhaven</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Stittsville</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Gloucester</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Manotick</span>
-          </div>
-        </div>
-        <div class="area-map fade-in">
-          <img src="/assets/images/OTTAWA-MAP.webp" alt="Ottawa water heater service area">
-        </div>
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Repair or Replace</span>
+      <h2>How to tell whether to repair or replace</h2>
+      <p>Not every water heater problem means a new unit. The honest answer depends on the age of the heater, what failed and what the repair costs compared with replacement. Here is how we approach it.</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>What you notice</th><th>Likely cause</th><th>Usually</th></tr></thead>
+          <tbody>
+            <tr><td>Water pooling around the base, or leaking from the tank body</td><td>Internal corrosion has breached the tank</td><td><strong>Replace.</strong> A leaking tank cannot be repaired.</td></tr>
+            <tr><td>No hot water, pilot will not stay lit</td><td>Thermocouple, gas valve or pilot assembly</td><td>Repair on a younger unit. On an older unit weigh the cost.</td></tr>
+            <tr><td>Water not hot enough, or runs out fast</td><td>Thermostat or gas control, sediment buildup, or a unit too small for the household</td><td>Repair or flush first. Replace if the tank is old or undersized.</td></tr>
+            <tr><td>Rumbling, popping or banging sounds</td><td>Sediment on the bottom of the tank</td><td>Flushing may help. Heavy buildup on an old tank suggests replacement.</td></tr>
+            <tr><td>Rusty or brown hot water</td><td>Anode rod used up, or corrosion inside the tank</td><td>New anode rod if caught early. Replace if the tank itself is corroding.</td></tr>
+            <tr><td>Dripping from the pressure relief valve</td><td>Excess pressure or temperature, or a failing valve</td><td>Needs prompt attention. Do not cap the valve.</td></tr>
+            <tr><td>Tankless unit shows an error code</td><td>Scale, venting, ignition or flow issue</td><td>Usually repairable. Diagnose first.</td></tr>
+          </tbody>
+        </table>
       </div>
-    </div>
-  </section>
-
-  
-  <div class="cta-band">
-    <div class="container">
-      <h2>No Hot Water? We Can Help Fast.</h2>
-      <p>Same-week installations and quick repairs across Ottawa. Get in touch today.</p>
-      <div class="cta-btns">
-        <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book Service</a>
-        <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i
-            class="fas fa-phone"></i> (613) 422-2939</a>
+      <p>A useful rule of thumb: if a repair would cost about half the price of a new installed unit, or the heater is around ten years old and has already needed work, replacement usually makes more sense. A new unit comes with a fresh warranty and better efficiency, and it saves you from paying for a second repair six months later. We would rather tell you that plainly than sell you a repair that will not last.</p>
+      <p>Whatever the symptom, if you smell gas around the heater, treat it as an emergency. Leave the house, then call 911 or Enbridge Gas on 1-866-763-5427.</p>
+      <div class="callout safety">
+        <p><strong>Gas safety:</strong> Rotten-egg smell, hissing near the heater, soot around the burner area or a CO alarm going off all mean stop using the appliance. Get everyone outside, call 911 or Enbridge Gas at 1-866-763-5427 from a safe distance, and have a licensed technician inspect the heater before it is used again. Test your carbon monoxide alarms monthly.</p>
       </div>
     </div>
   </div>
+</section>
+
+{% set ctaTitle = "Water heater leaking or not heating?" %}{% set ctaText = "Send us your details and we will call to arrange a visit." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Know Your Rights</span>
+      <h2>Rental water heaters in Ontario: what to know before you sign or switch</h2>
+      <p>Many Ontario homeowners are paying monthly rental fees for a water heater they would be better off owning, and plenty did not realize it was a long-term contract. If you are renting, or considering a rental, these are the points worth knowing. They come from Ontario's Consumer Protection Act and the Ministry's published guidance.</p>
+      <ul>
+        <li><strong>Door-to-door sales of water heaters are restricted.</strong> Water heaters are among the products that cannot be sold or contracted at your home unless you invited the business to come. A contract created by unsolicited door-to-door marketing can be void, meaning you may keep the equipment without obligation.</li>
+        <li><strong>You get a 10-day cooling-off period.</strong> If you invite a business to your home and sign a contract for a water heater, you can cancel for any reason within 10 days of receiving the written agreement.</li>
+        <li><strong>Liens on your property have been restricted.</strong> Ontario's Homeowner Protection Act prohibits registering Notices of Security Interest on title for consumer goods such as water heaters.</li>
+        <li><strong>Buying a home can mean taking over a rental.</strong> If you purchase a property, you may be responsible for an existing water heater rental contract. Check the agreement of purchase and sale and ask the seller for the paperwork.</li>
+      </ul>
+      <p>If you decide to move from a rental to an owned heater, start by asking your rental company for the buyout price in writing, along with any removal fees. Compare that to the cost of a new owned unit installed and to what you would pay in rental fees over the next ten years. We will go through those numbers with you honestly. Sometimes buying out the existing unit is sensible, and sometimes it is better to replace it outright. If you have a contract question or complaint, Consumer Protection Ontario can help on 1-800-889-9768.</p>
+    </div>
+  </div>
+</section>
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Pricing</span>
+      <h2>What affects the cost of a new water heater</h2>
+      <p>We give a written price before we start, after seeing the unit, the venting and the gas piping. The price depends on a handful of things you can understand up front:</p>
+      <ul>
+        <li><strong>Type and size of the unit.</strong> A larger tank or a higher-output tankless unit costs more, and so does a condensing model compared with a standard one.</li>
+        <li><strong>Venting.</strong> A like-for-like swap on good existing venting is the simplest case. New plastic venting, a chimney liner or moving the termination adds cost.</li>
+        <li><strong>Gas supply.</strong> Tankless units draw far more gas at once than a tank. If your gas line is too small, it may need upgrading.</li>
+        <li><strong>Location and access.</strong> Relocating the heater or working in a tight space takes longer.</li>
+        <li><strong>Extras.</strong> Expansion tanks, recirculation pumps, new shut-off valves and water treatment all add to the total.</li>
+      </ul>
+      <p>As a general reference, published Canadian cost guides in 2026 put an installed gas tankless unit at roughly $2,800 to $4,500 when it replaces an existing gas tank on compatible venting, about $4,000 to $6,500 for a condensing model that needs new PVC venting, and $5,000 to $10,000 or more when a gas line upgrade is needed. Standard tank replacements cost considerably less. Treat those figures as a rough guide only. Your price depends on your home, which is why we look before we quote.</p>
+
+      <h3>Rebates and incentives</h3>
+      <p>Ontario's Home Renovation Savings program, run by Enbridge Gas and Save on Energy, lists up to $500 for an ENERGY STAR certified heat pump water heater that replaces a natural gas unit. It requires a home energy assessment before work begins and a professional installer. At the time of writing we do not see a rebate listed for conventional gas tank or tankless water heaters, but programs and amounts change, so confirm current details at saveonenergy.ca before you buy.</p>
+    </div>
+  </div>
+</section>
+
+{% set ctaTitle = "Want a price for your home?" %}{% set ctaText = "We look at your venting and gas line first, so the quote is the real one." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Safe, Licensed Work</span>
+      <h2>Why a licensed installer matters, and what a good installation includes</h2>
+      <p>Gas water heaters are regulated in Ontario for a reason. A badly vented or badly connected unit can leak gas or produce carbon monoxide. Only TSSA-registered fuel contractors and certified gas technicians may legally work on fuel-fired appliances, and the TSSA publishes a lookup tool so you can verify any contractor before hiring them. That includes us, and we encourage you to check. Enbridge Gas also points out that it does not sell or repair appliances, so keeping them safe is the owner's responsibility, and it recommends an annual inspection by a qualified, licensed heating contractor.</p>
+      <p>A proper replacement visit follows a clear sequence:</p>
+      <ol>
+        <li><strong>Assessment.</strong> We check the existing unit, venting, gas line, water connections and the space it sits in, and confirm the right size.</li>
+        <li><strong>Written quote.</strong> You see the price and what it covers before any work begins.</li>
+        <li><strong>Removal and installation.</strong> The old unit is drained and removed, and the new one is connected with the right fittings, shut-off valves and pressure relief discharge.</li>
+        <li><strong>Gas and venting checks.</strong> Connections are leak-tested and the venting and combustion are checked for safe operation.</li>
+        <li><strong>Walkthrough.</strong> We show you the shut-offs, the temperature setting and basic maintenance, and leave you the paperwork and warranty details.</li>
+      </ol>
+      <p>If your water heater shares a chimney with a furnace and you are upgrading the furnace to a high-efficiency model, mention it. The furnace may stop using the chimney, leaving the water heater venting into a flue that is now oversized. That is a common situation in older Ottawa homes and it usually needs attention.</p>
+    </div>
+  </div>
+</section>
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Related Guides</span>
+      <h2>Keep exploring</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/pages/water-heater.html"><strong>Tank Water Heaters</strong>Sizing, venting, anode rods and when to replace a storage tank. <span>Read the guide &rarr;</span></a>
+        <a class="related-card" href="/pages/tankless-water-heater.html"><strong>Tankless Water Heaters</strong>Winter sizing, gas line needs, maintenance and costs. <span>Read the guide &rarr;</span></a>
+        <a class="related-card" href="/pages/gas-lines.html"><strong>Gas Lines</strong>Upgrades and new gas piping for water heaters and appliances. <span>Read the guide &rarr;</span></a>
+        <a class="related-card" href="/pages/furnace.html"><strong>Furnace Services</strong>Installation, repair and tune-ups for Ottawa winters. <span>Read the guide &rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include "faq.njk" %}
+
+<section class="service-area-section">
+  <div class="container">
+    <div class="area-layout">
+      <div>
+        <div class="section-header">
+          <span class="section-label">Where We Work</span>
+          <h2>Water Heater Services Across Ottawa</h2>
+        </div>
+        <div class="area-cities">
+          <a class="area-city" href="/locations/ottawa.html"><i class="fas fa-map-pin"></i> Ottawa</a>
+          <a class="area-city" href="/locations/orleans.html"><i class="fas fa-map-pin"></i> Orléans</a>
+          <a class="area-city" href="/locations/kanata.html"><i class="fas fa-map-pin"></i> Kanata</a>
+          <a class="area-city" href="/locations/nepean.html"><i class="fas fa-map-pin"></i> Nepean</a>
+          <a class="area-city" href="/locations/barrhaven.html"><i class="fas fa-map-pin"></i> Barrhaven</a>
+          <a class="area-city" href="/locations/stittsville.html"><i class="fas fa-map-pin"></i> Stittsville</a>
+          <a class="area-city" href="/locations/gloucester.html"><i class="fas fa-map-pin"></i> Gloucester</a>
+          <a class="area-city" href="/locations/manotick.html"><i class="fas fa-map-pin"></i> Manotick</a>
+        </div>
+      </div>
+      <div class="area-map">
+        <img src="/assets/images/OTTAWA-MAP.webp" alt="Map of Ottawa neighbourhoods served for water heater installation and repair" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>No Hot Water? Let's Get It Sorted.</h2>
+    <p>Fast repairs and clear, written quotes for water heater replacement across Ottawa.</p>
+    <div class="cta-btns">
+      <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book Service</a>
+      <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i class="fas fa-phone"></i> (613) 422-2939</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-label">FAQ</span>
+        <h2>{{ faqHeading or "Frequently Asked Questions" }}</h2>
+      </div>
+      <div class="faq-list">
+        {%- for f in faqs %}
+        <div class="faq-item">
+          <button class="faq-q">{{ f.q }} <i class="fas fa-plus"></i></button>
+          <div class="faq-a">{{ f.a }}</div>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>

@@ -1,10 +1,10 @@
 ---
 layout: "base.njk"
 title: "Comfortrama Heating & Cooling Ottawa | HVAC, Gas Lines & More | (613) 422-2939"
-description: "Ottawa's trusted HVAC specialists. Furnace, AC, gas lines, water heaters & more. Licensed G2 technician. Serving Ottawa, Kanata, Orleans, Nepean. Call (613) 422-2939."
+description: "Ottawa's trusted HVAC specialists. Furnace, AC, gas lines, water heaters & more. Licensed technician. Serving Ottawa, Kanata, Orleans, Nepean. Call (613) 422-2939."
 permalink: "/index.html"
 ogTitle: "Comfortrama Heating & Cooling | Ottawa HVAC Experts"
-ogDescription: "Furnace, AC, gas lines & water heaters. Licensed G2 technician serving Ottawa. Call (613) 422-2939."
+ogDescription: "Furnace, AC, gas lines & water heaters. Licensed technician serving Ottawa. Call (613) 422-2939."
 pageCss: ["home.css"]
 ---
 <section class="hero-video" id="home">
@@ -32,10 +32,12 @@ pageCss: ["home.css"]
         <div class="hero-form-box">
           <h3 class="hero-form-title">GET HELP FAST</h3>
           <p class="hero-form-sub">Tell us what's going on — we'll call you back within the hour.</p>
-          <form action="https://api.web3forms.com/submit" method="POST" id="heroForm" target="_blank">
+          <form action="https://api.web3forms.com/submit" method="POST" id="heroForm" class="js-quote-form">
             <input type="hidden" name="access_key" value="d765b1bf-10b7-4f13-9a7c-322d71911a9b">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-            <input type="hidden" name="_captcha" value="true">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="hidden" name="subject" value="Website quote request (homepage)">
+            <input type="hidden" name="from_name" value="Comfortrama Website">
+            <input type="hidden" name="page_url" value="">
             <div class="hf-row">
               <div class="hf-group">
                 <label>FIRST NAME <span>*</span></label>
@@ -125,8 +127,7 @@ pageCss: ["home.css"]
         <div class="service-card fade-in">
           <div class="card-icon"><i class="fas fa-burn"></i></div>
           <h3>Gas Lines</h3>
-          <p>BBQ hookups, stove connections, fireplace lines, dryer hookups, generator feeds — all by our licensed G2
-            technician.</p>
+          <p>BBQ hookups, stove connections, fireplace lines, dryer hookups, generator feeds — all by our licensed technician.</p>
           <a href="#gas-services" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
         </div>
         <div class="service-card fade-in">
@@ -267,7 +268,7 @@ pageCss: ["home.css"]
             <div class="why-item fade-in">
               <div class="why-icon"><i class="fas fa-medal"></i></div>
               <div>
-                <h4>Licensed G2 Gas Technician</h4>
+                <h4>Licensed Gas Technician</h4>
                 <p>TSSA-certified and fully insured. Every gas line and appliance connection is done to code.</p>
               </div>
             </div>
@@ -487,10 +488,12 @@ pageCss: ["home.css"]
         </div>
         <div class="form-box fade-in">
           <h3>Request a Service</h3>
-          <form action="https://api.web3forms.com/submit" method="POST" id="contactForm" target="_blank">
+          <form action="https://api.web3forms.com/submit" method="POST" id="contactForm" class="js-quote-form">
             <input type="hidden" name="access_key" value="d765b1bf-10b7-4f13-9a7c-322d71911a9b">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-            <input type="hidden" name="_captcha" value="true">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <input type="hidden" name="subject" value="Website quote request (homepage)">
+            <input type="hidden" name="from_name" value="Comfortrama Website">
+            <input type="hidden" name="page_url" value="">
             <div class="form-row">
               <div class="form-group">
                 <label for="name">Full Name</label>

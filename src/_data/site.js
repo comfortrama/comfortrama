@@ -8,7 +8,8 @@ module.exports = {
   email: "comfortrama@gmail.com",
   hours: "Mon – Sat: 8am – 6pm",
   gtagId: "AW-17993415445",
-  conversionLabel: "AW-17993415445/VrMbCLeijrwcEJX29oND",
+  ga4Id: "", // paste a GA4 measurement ID (G-XXXXXXXXXX) here when you create the property
+  reviews: { rating: "5.0", count: 24 },
   logo: "/assets/images/613-422-2939.png",
   logoIcon: "/assets/images/Screenshot_2025-07-05_220316.png",
   ogImage: "/assets/images/LOGO__1_.webp",
