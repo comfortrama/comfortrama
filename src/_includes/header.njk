@@ -13,13 +13,19 @@
       <nav aria-label="Main">
         <ul>
           <li><a href="/"{% if page.url == "/index.html" %} class="active"{% endif %}>Home</a></li>
-          <li class="nav-dropdown">
+          <li class="nav-dropdown has-mega">
             <a href="/pages/services.html">Services <i class="fas fa-chevron-down" style="font-size:.7rem;"></i></a>
-            <ul class="dropdown-menu">
-              {%- for s in site.services %}
-              <li><a href="{{ s.url }}">{{ s.title }}</a></li>
+            <div class="dropdown-menu mega">
+              {%- for g in site.serviceGroups %}
+              <div class="mega-col">
+                <span class="mega-head"><i class="fas {{ g.icon }}"></i> {{ g.title }}</span>
+                {%- for s in g.items %}
+                <a href="{{ s.url }}">{{ s.title }}</a>
+                {%- endfor %}
+              </div>
               {%- endfor %}
-            </ul>
+              <a class="mega-all" href="/pages/services.html">View all services &rarr;</a>
+            </div>
           </li>
           <li class="nav-dropdown">
             <a href="/locations/ottawa.html">Locations <i class="fas fa-chevron-down" style="font-size:.7rem;"></i></a>

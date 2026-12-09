@@ -8,11 +8,14 @@
         </div>
         <div class="footer-col">
           <h4>Services</h4>
+          {%- for g in site.serviceGroups %}
+          <p class="footer-subhead">{{ g.title }}</p>
           <ul>
-            {%- for s in site.services %}
+            {%- for s in g.items %}
             <li><a href="{{ s.url }}">{{ s.title }}</a></li>
             {%- endfor %}
           </ul>
+          {%- endfor %}
         </div>
         <div class="footer-col">
           <h4>Service Areas</h4>
