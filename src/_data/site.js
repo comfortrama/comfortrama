@@ -14,17 +14,29 @@ module.exports = {
   logoIcon: "/assets/images/Screenshot_2025-07-05_220316.png",
   ogImage: "/assets/images/LOGO__1_.webp",
   year: new Date().getFullYear(),
-  services: [
-    { title: "Furnace", url: "/pages/furnace.html" },
-    { title: "Heating Overview", url: "/pages/heating.html" },
-    { title: "Cooling & AC", url: "/pages/cooling.html" },
-    { title: "Ductless Mini-Splits", url: "/pages/ductless.html" },
-    { title: "Water Heaters", url: "/pages/water-heater.html" },
-    { title: "Water Heating Overview", url: "/pages/water-heating.html" },
-    { title: "Tankless Water Heaters", url: "/pages/tankless-water-heater.html" },
-    { title: "Gas Lines", url: "/pages/gas-lines.html" },
-    { title: "Fireplaces & BBQ", url: "/pages/fireplace-gas.html" },
-    { title: "HRV / Air Quality", url: "/pages/hrv.html" }
+  serviceGroups: [
+    { title: "Heating", icon: "fa-fire", items: [
+      { title: "Furnace Installation & Repair", url: "/pages/furnace.html" },
+      { title: "Heating Overview", url: "/pages/heating.html" },
+      { title: "HRV / Air Quality", url: "/pages/hrv.html" }
+    ]},
+    { title: "Cooling", icon: "fa-snowflake", items: [
+      { title: "Central Air Conditioning", url: "/pages/cooling.html" },
+      { title: "Ductless Mini-Splits", url: "/pages/ductless.html" }
+    ]},
+    { title: "Water Heating", icon: "fa-droplet", items: [
+      { title: "Water Heater Guide", url: "/pages/water-heating.html" },
+      { title: "Tank Water Heaters", url: "/pages/water-heater.html" },
+      { title: "Tankless Water Heaters", url: "/pages/tankless-water-heater.html" }
+    ]},
+    { title: "Gas & Fireplaces", icon: "fa-fire-flame-curved", items: [
+      { title: "Gas Fireplace Services", url: "/pages/fireplace-gas.html" },
+      { title: "Fireplace Repair", url: "/pages/gas-fireplace-repair.html" },
+      { title: "Fireplace Installation & Conversion", url: "/pages/gas-fireplace-installation.html" },
+      { title: "Fireplace Inspection & Service", url: "/pages/gas-fireplace-maintenance.html" },
+      { title: "Fireplace Gas Lines", url: "/pages/fireplace-gas-line.html" },
+      { title: "Gas Lines & BBQ Hookups", url: "/pages/gas-lines.html" }
+    ]}
   ],
   locations: [
     { title: "Ottawa", url: "/locations/ottawa.html" },
