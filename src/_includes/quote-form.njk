@@ -1,0 +1,46 @@
+{#- Multi-step quote form. Set before including: qfId (unique prefix), qfIssues (list), qfCta (button text), qfSubject -#}
+<form action="https://api.web3forms.com/submit" method="POST" class="js-quote-form qf-multistep" data-phone="{{ site.phone }}" data-phone-href="{{ site.phoneHref }}">
+  <input type="hidden" name="access_key" value="d765b1bf-10b7-4f13-9a7c-322d71911a9b">
+  <input type="hidden" name="subject" value="{{ qfSubject }}">
+  <input type="hidden" name="from_name" value="Comfortrama Website">
+  <input type="hidden" name="page_url" value="">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+  <div class="qf-progress" aria-live="polite">
+    <span class="qf-progress-text">Step 1 of 4</span>
+    <div class="qf-bar"><span></span></div>
+  </div>
+
+  <fieldset class="qf-step" data-step="1">
+    <legend class="qf-q">What's going on?</legend>
+    <div class="qf-options">
+      {%- for o in qfIssues %}
+      <label class="qf-option"><input type="radio" name="problem" value="{{ o }}" required><span>{{ o }}</span></label>
+      {%- endfor %}
+    </div>
+  </fieldset>
+
+  <div class="qf-step" data-step="2">
+    <label class="qf-q" for="{{ qfId }}-name">What's your name?</label>
+    <input type="text" id="{{ qfId }}-name" name="name" autocomplete="name" placeholder="First and last name" required>
+  </div>
+
+  <div class="qf-step" data-step="3">
+    <label class="qf-q" for="{{ qfId }}-phone">What's the best phone number?</label>
+    <input type="tel" id="{{ qfId }}-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(613) 555-0000" required>
+  </div>
+
+  <div class="qf-step" data-step="4">
+    <label class="qf-q" for="{{ qfId }}-address">What's the address for the visit?</label>
+    <input type="text" id="{{ qfId }}-address" name="address" autocomplete="street-address" placeholder="Street address and postal code" required>
+  </div>
+
+  <p class="qf-field-error" role="alert"></p>
+
+  <div class="qf-nav">
+    <button type="button" class="qf-back">&larr; Back</button>
+    <button type="button" class="qf-next">Next &rarr;</button>
+    <button type="submit" class="qf-submit"><i class="fas fa-paper-plane"></i> {{ qfCta }}</button>
+  </div>
+  <p class="qf-note">No obligation. Prefer to talk? Call <a href="{{ site.phoneHref }}">{{ site.phone }}</a>.</p>
+</form>

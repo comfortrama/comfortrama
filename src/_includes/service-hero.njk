@@ -26,38 +26,11 @@
       <div class="quote-card" id="quote">
         <h2 class="quote-title">Get Your Quote</h2>
         <p class="quote-sub">Tell us what's going on and we'll call you to arrange a visit.</p>
-        <form action="https://api.web3forms.com/submit" method="POST" class="js-quote-form" data-phone="{{ site.phone }}" data-phone-href="{{ site.phoneHref }}">
-          <input type="hidden" name="access_key" value="d765b1bf-10b7-4f13-9a7c-322d71911a9b">
-          <input type="hidden" name="subject" value="Website quote request: {{ hero.h1 }}">
-          <input type="hidden" name="from_name" value="Comfortrama Website">
-          <input type="hidden" name="page_url" value="">
-          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-          <div class="qf-group">
-            <label for="qf-name">Full name</label>
-            <input type="text" id="qf-name" name="name" autocomplete="name" required>
-          </div>
-          <div class="qf-row">
-            <div class="qf-group">
-              <label for="qf-phone">Phone</label>
-              <input type="tel" id="qf-phone" name="phone" autocomplete="tel" inputmode="tel" required>
-            </div>
-            <div class="qf-group">
-              <label for="qf-postal">Postal code</label>
-              <input type="text" id="qf-postal" name="postal" autocomplete="postal-code" required>
-            </div>
-          </div>
-          <div class="qf-group">
-            <label for="qf-issue">What do you need?</label>
-            <select id="qf-issue" name="issue" required>
-              <option value="" disabled{% if not hero.issue %} selected{% endif %}>Choose one</option>
-              {%- for o in ["Water heater – repair", "Water heater – replacement", "Tankless water heater – installation", "Replace a rental water heater", "Not sure yet"] %}
-              <option{% if hero.issue == o %} selected{% endif %}>{{ o }}</option>
-              {%- endfor %}
-            </select>
-          </div>
-          <button type="submit" class="qf-submit"><i class="fas fa-paper-plane"></i> {{ hero.cta or "Get My Quote" }}</button>
-          <p class="qf-note">No obligation. Prefer to talk? Call <a href="{{ site.phoneHref }}">{{ site.phone }}</a>.</p>
-        </form>
+        {%- set qfId = "qf" %}
+        {%- set qfCta = hero.cta or "Get My Quote" %}
+        {%- set qfSubject = "Website quote request: " + hero.h1 %}
+        {%- set qfIssues = hero.issues or ["No hot water or not enough", "Leaking water heater", "Replace my water heater", "Install a tankless water heater", "Replace a rental water heater", "Something else"] %}
+        {% include "quote-form.njk" %}
       </div>
     </div>
   </div>
