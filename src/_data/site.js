@@ -27,6 +27,7 @@ module.exports = {
     { title: "Water Heating", icon: "fa-droplet", items: [
       { title: "Water Heater Guide", url: "/pages/water-heating.html" },
       { title: "Tank Water Heaters", url: "/pages/water-heater.html" },
+      { title: "Water Heater Repair", url: "/pages/water-heater-repair.html" },
       { title: "Tankless Water Heaters", url: "/pages/tankless-water-heater.html" }
     ]},
     { title: "Gas & Fireplaces", icon: "fa-fire-flame-curved", items: [
