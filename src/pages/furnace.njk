@@ -1,219 +1,196 @@
 ---
 layout: "base.njk"
-title: "Furnace Installation, Repair & Maintenance Ottawa | Comfortrama (613) 422-2939"
-description: "Ottawa furnace experts. High-efficiency furnace installation, emergency repair & seasonal tune-ups. Licensed technician. All major brands. Call (613) 422-2939."
+title: "Furnace Repair & Replacement Ottawa | Comfortrama"
+description: "Furnace repair, replacement and tune-ups in Ottawa by licensed gas technicians. Honest repair-or-replace advice and a written quote. (613) 422-2939"
 permalink: "/pages/furnace.html"
+pageCss: ["article.css", "conversion.css"]
+callBar: true
+lastmod: 2026-12-12
+hero:
+  label: "Furnace Services"
+  h1: "Furnace Repair & Replacement in Ottawa"
+  text: "When the furnace quits in an Ottawa winter you need a clear answer, not a sales pitch. We diagnose the problem, tell you whether it is worth repairing and give you a written price before any work starts."
+  cta: "Get My Quote"
+  issues:
+    - "No heat"
+    - "Not enough heat or uneven heat"
+    - "Strange noises or smells"
+    - "Furnace keeps shutting off"
+    - "Replace my furnace"
+    - "Annual tune-up"
+    - "Something else"
+  crumbs:
+    - { name: "Home", url: "/" }
+    - { name: "Heating", url: "/pages/heating.html" }
+    - { name: "Furnace" }
+serviceName: "Furnace Repair, Replacement and Maintenance"
+serviceType: "Furnace repair"
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Heating", url: "/pages/heating.html" }
+  - { name: "Furnace", url: "/pages/furnace.html" }
+faqHeading: "Furnace Questions, Answered"
+faqs:
+  - q: "How do I know if my furnace needs repair or replacement?"
+    a: "Age, the type of fault and the repair history are the three things that matter. A furnace under about 12 years old with a failed igniter, flame sensor or pressure switch is nearly always worth repairing. A furnace 15 to 20 years old with a cracked heat exchanger, or one that needs repeated repairs, is usually better replaced. If the repair quote approaches half the cost of a new installed furnace, put the money toward the new one."
+  - q: "How long does a furnace last?"
+    a: "Roughly 15 to 20 years for a well-maintained gas furnace, though it varies with how hard it works, how often the filter is changed and whether it gets an annual tune-up. Ottawa's long heating season means furnaces here run more hours per year than in milder cities, so they tend to wear toward the earlier end of that range if neglected."
+  - q: "My furnace is blowing cold air. What is wrong?"
+    a: "Common causes are a dirty flame sensor or a failed igniter that shuts the burner off, a clogged filter causing the furnace to overheat and shut down on its limit switch, or a thermostat set to fan-only. Check that the thermostat is on Heat and the filter is clean. If the burner keeps starting and stopping, it needs a technician."
+  - q: "Is a high-efficiency furnace worth it?"
+    a: "In a cold climate with a long heating season, usually yes. A condensing furnace is typically 95 to 98 percent efficient, which means almost all of the gas you pay for becomes heat in your home rather than leaving up the chimney. The trade-offs are a higher purchase price, plastic venting through a wall or roof and a condensate drain that has to be routed and protected from freezing. We check all three on site before quoting."
+  - q: "What size furnace do I need?"
+    a: "It should be sized from a heat-loss calculation for your house, not from the old furnace or square footage alone. Many homes have been insulated, re-windowed or renovated since the original furnace was fitted, so the old unit may well be oversized. An oversized furnace cycles on and off too often, which wastes energy, wears parts and heats unevenly."
+  - q: "What should I do if my carbon monoxide alarm goes off?"
+    a: "Get everyone, including pets, out of the house, then call 911. Do not go back in to look for the cause. Once the fire department has cleared the home, do not run the furnace until a licensed gas technician has inspected it. Make sure you have working CO alarms on every level and outside sleeping areas, and replace them at the end of their stated life."
+  - q: "How often should I service my furnace?"
+    a: "Once a year, ideally in the fall before the heating season starts. A tune-up covers cleaning the burners and flame sensor, checking the heat exchanger, inspecting the venting, testing safety controls and measuring combustion. Change or clean the filter every one to three months, depending on the filter type and whether you have pets."
 ---
-<section class="page-hero">
-    <div class="container">
-      <div class="page-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <i class="fas fa-chevron-right"></i>
-          <a href="/pages/heating.html">Heating</a>
-          <i class="fas fa-chevron-right"></i>
-          <span>Furnace</span>
-        </div>
-        <span class="section-label" style="color:rgba(255,255,255,.7);">Furnace Services</span>
-        <h1>Furnace Installation, Repair & Maintenance</h1>
-        <p>Ottawa winters are no joke. Comfortrama keeps your furnace running reliably — from new installs and
-          replacements to emergency repairs and annual tune-ups.</p>
-        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+{% include "service-hero.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Furnace Guide</span>
+      <h2>Repairing or replacing a furnace in Ottawa: what to know first</h2>
+      <p>Most Ottawa homes are heated by a natural gas forced-air furnace. When it fails, the question every homeowner faces is the same: is it worth fixing or is it time to replace it? This page explains the common faults, how to tell a minor repair from a major one and what to look for in a new furnace, so you can make the decision with confidence.</p>
+      <div class="quick-answer">
+        <strong>Quick answer</strong>
+        Repair a furnace under about 12 years old with a failed component. Replace one that is 15 to 20 years old and needs a major part, has a cracked heat exchanger, or has already been repaired more than once recently.
+      </div>
+
+      <h2 style="margin-top:2.5rem;">Common furnace problems</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Symptom</th><th>Common causes</th><th>Check first</th></tr></thead>
+          <tbody>
+            <tr><td><strong>No heat at all</strong></td><td>Tripped breaker, blown fuse on the control board, failed igniter, closed gas valve, blocked condensate drain</td><td>Thermostat on Heat, furnace switch on, breaker, gas supply</td></tr>
+            <tr><td><strong>Starts, then shuts off</strong></td><td>Dirty flame sensor, restricted vent or intake, overheating from a clogged filter</td><td>Replace the filter</td></tr>
+            <tr><td><strong>Blows cool air</strong></td><td>Burner failing to stay lit, thermostat set to fan, limit switch tripping</td><td>Thermostat setting and filter</td></tr>
+            <tr><td><strong>Banging or rattling</strong></td><td>Loose panel, delayed ignition, ductwork expansion</td><td>Panels and filter door fully closed</td></tr>
+            <tr><td><strong>Squealing or grinding</strong></td><td>Worn blower motor bearings or a failing belt or blower wheel</td><td>Call, as running it can damage the motor</td></tr>
+            <tr><td><strong>Water around the furnace</strong></td><td>Blocked or frozen condensate line, failed condensate pump</td><td>Condensate drain and trap</td></tr>
+            <tr><td><strong>Yellow or flickering flame</strong></td><td>Dirty burners or a combustion problem</td><td>Do not ignore; call for service</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Many "no heat" calls turn out to be simple: a dirty flame sensor, a clogged filter or a blocked condensate drain. Those are quick repairs. The ones to take seriously are anything involving the heat exchanger, carbon monoxide or the venting, because those are safety issues, not comfort issues.</p>
+
+      <div class="callout safety">
+        <p><strong>Carbon monoxide is odourless.</strong> If your CO alarm sounds, get everyone outside and call 911. If you smell gas, leave and call 911 or Enbridge Gas at 1-866-763-5427 from a safe distance. Do not relight or restart the furnace until a licensed technician has inspected it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+    <div class="service-type-card">
+      <div>
+        <span class="section-label">What We Do</span>
+        <h2>Furnace services</h2>
+        <p>One licensed team handles the diagnosis, the repair or the replacement, the gas connection and the venting, so nothing is passed between contractors.</p>
+        <ul class="service-list">
+          <li><i class="fas fa-check-circle"></i> Furnace repair and diagnosis, gas and propane</li>
+          <li><i class="fas fa-check-circle"></i> Igniter, flame sensor, pressure switch and control board repair</li>
+          <li><i class="fas fa-check-circle"></i> Blower motor and inducer motor replacement</li>
+          <li><i class="fas fa-check-circle"></i> High-efficiency furnace replacement</li>
+          <li><i class="fas fa-check-circle"></i> Heat-loss calculation and proper sizing</li>
+          <li><i class="fas fa-check-circle"></i> Annual furnace tune-up and safety inspection</li>
+          <li><i class="fas fa-check-circle"></i> Condensate drain, venting and combustion air work</li>
+        </ul>
+        <div class="type-btns">
           <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Service</a>
-          <a href="tel:6134222939" class="btn btn-white"><i class="fas fa-phone"></i> (613) 422-2939</a>
+          <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section style="padding:3rem 0;background:white;">
-    <div class="container">
-      <div style="max-width:780px;margin:0 auto;text-align:center;" class="fade-in">
-        <span class="section-label">Ottawa's Furnace Specialists</span>
-        <h2>Your First Line of Defence Against Ottawa Winters</h2>
-        <p style="margin-top:.75rem;font-size:1.05rem;">Your furnace is the heart of your home's comfort system.
-          Comfortrama specializes in the installation, service, and repair of all major furnace makes and models — with
-          a focus on efficiency, reliability, and honest pricing. Whether you need a tune-up before winter or a full
-          replacement, we've got you covered.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="service-detail">
-    <div class="container">
-
-      <div class="service-type-card">
-        <div>
-          <span class="section-label">New System</span>
-          <h2>Furnace Installation & Replacement</h2>
-          <p>Whether you're upgrading an aging system or installing in a new build, Comfortrama handles the full job —
-            proper sizing, equipment selection, installation, and commissioning. We only install equipment we stand
-            behind.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Free in-home assessment & quote</li>
-            <li><i class="fas fa-check-circle"></i> Proper heat load calculation & sizing</li>
-            <li><i class="fas fa-check-circle"></i> High-efficiency models (up to 98% AFUE)</li>
-            <li><i class="fas fa-check-circle"></i> All major brands: KeepRite, Lennox, Carrier, Rheem</li>
-            <li><i class="fas fa-check-circle"></i> Full start-up, testing & thermostat programming</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Get a
-              Quote</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/furnace.png" alt="High-efficiency furnace installation Ottawa">
-        </div>
-      </div>
-
-      <div class="service-type-card reverse">
-        <div>
-          <span class="section-label">Emergency & Diagnostic</span>
-          <h2>Furnace Repair</h2>
-          <p>Furnace stopped working? Strange noises, weak heat, or a pilot that won't stay lit? Our licensed
-            technicians diagnose and repair all furnace makes and models — quickly and at upfront prices.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Fast response — same or next day service</li>
-            <li><i class="fas fa-check-circle"></i> Ignitor, heat exchanger & blower motor repair</li>
-            <li><i class="fas fa-check-circle"></i> Gas valve, pressure switch & control board issues</li>
-            <li><i class="fas fa-check-circle"></i> All makes & models serviced</li>
-            <li><i class="fas fa-check-circle"></i> Honest repair vs. replace recommendation</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book
-              Repair</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/furnace.png" alt="Furnace repair Ottawa">
-        </div>
-      </div>
-
-      <div class="service-type-card">
-        <div>
-          <span class="section-label">Annual Service</span>
-          <h2>Furnace Tune-Up & Maintenance</h2>
-          <p>An annual tune-up is the single best thing you can do for your furnace. It extends equipment life, lowers
-            your gas bill, and helps catch small issues before they become expensive breakdowns — especially heading
-            into winter.</p>
-          <ul class="service-list">
-            <li><i class="fas fa-check-circle"></i> Full system inspection & cleaning</li>
-            <li><i class="fas fa-check-circle"></i> Burner & heat exchanger inspection</li>
-            <li><i class="fas fa-check-circle"></i> Flue & venting check</li>
-            <li><i class="fas fa-check-circle"></i> Filter replacement & airflow check</li>
-            <li><i class="fas fa-check-circle"></i> Carbon monoxide safety test</li>
-          </ul>
-          <div class="type-btns">
-            <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book
-              Tune-Up</a>
-            <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
-          </div>
-        </div>
-        <div class="service-type-img">
-          <img src="/assets/images/furnace.png" alt="Furnace tune-up and maintenance Ottawa">
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <div class="stats-strip">
-    <div class="container">
-      <div class="stats-row">
-        <div class="stat-item fade-in">
-          <div class="stat-num">15<span>+</span></div>
-          <div class="stat-label">Years in Ottawa</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">500<span>+</span></div>
-          <div class="stat-label">Furnaces Installed</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">5<span>★</span></div>
-          <div class="stat-label">Google Rating</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">24<span>h</span></div>
-          <div class="stat-label">Response Time</div>
-        </div>
+      <div class="service-type-img">
+        <img src="/assets/images/furnace.png" alt="High-efficiency gas furnace installed in a basement mechanical room" loading="lazy">
       </div>
     </div>
   </div>
+</section>
 
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">FAQ</span>
-        <h2>Furnace Questions, Answered</h2>
+{% set ctaTitle = "Furnace not working?" %}{% set ctaText = "Describe what it is doing and we will call you to arrange a visit." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Replacement</span>
+      <h2>What to look for in a new furnace</h2>
+      <p>A furnace is a 15 to 20 year decision, so it is worth understanding the main choices before you ask for quotes.</p>
+      <h3>Efficiency</h3>
+      <p>Furnaces are rated by AFUE, the percentage of fuel turned into heat for the house. Older mid-efficiency units are around 80 percent. Modern condensing furnaces are typically 95 to 98 percent, and they pull so much heat from the exhaust that they vent through plastic pipe and drain water. In a heating season as long as Ottawa's, the extra efficiency adds up.</p>
+      <h3>Single-stage, two-stage and modulating</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th>Type</th><th>How it runs</th><th>Good fit when</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Single-stage</strong></td><td>Full output whenever it is on</td><td>Budget matters most and the home heats evenly</td></tr>
+            <tr><td><strong>Two-stage</strong></td><td>Runs low most of the time, high on the coldest days</td><td>You want quieter, more even heat at a moderate price</td></tr>
+            <tr><td><strong>Modulating</strong></td><td>Adjusts output in small steps to match demand</td><td>You want the steadiest temperatures and the lowest running cost</td></tr>
+          </tbody>
+        </table>
       </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q">How often should I service my furnace? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Once a year, ideally in September or October before heating season. Annual maintenance
-            keeps your system efficient, extends its lifespan, and helps prevent unexpected breakdowns in the middle of
-            winter.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">How long does a furnace last? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Most furnaces last 15–20 years with proper maintenance. If yours is approaching that range
-            and needing frequent repairs, replacement is often more cost-effective than continuing to fix it.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">What AFUE rating should I look for? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">For Ottawa's climate, we recommend a minimum 95% AFUE rating. High-efficiency furnaces
-            (96–98% AFUE) cost more upfront but offer significant gas bill savings over time.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Do you offer emergency furnace repair? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Yes. A no-heat situation in Ottawa winter is an emergency. Call us at (613) 422-2939 and
-            we'll prioritize your call for same or next-day service.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">What are signs my furnace needs repair? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Watch for unusual noises (banging, squealing), inconsistent heat, a yellow or flickering
-            burner flame, rising gas bills, or a furnace that short-cycles (turns on and off frequently). Any of these
-            warrant a service call.</div>
-        </div>
-      </div>
+      <h3>Blower motor</h3>
+      <p>A variable-speed (ECM) blower uses much less electricity than a standard motor, runs more quietly and moves air more evenly. It also pairs well with central air conditioning and an HRV, because it can run at low speed to circulate air without a big electricity cost.</p>
+      <h3>Sizing and venting</h3>
+      <p>The right furnace size comes from a heat-loss calculation on your home. We also check the venting route, the combustion air supply and where the condensate drain will go, because those decide whether a high-efficiency install is straightforward or needs extra work. If your water heater shares the chimney with the old furnace, replacing the furnace changes the water heater's venting too, and we cover that as part of the job.</p>
+      <h3>Heat pumps and hybrid systems</h3>
+      <p>If you are replacing both furnace and air conditioner, a cold-climate heat pump paired with a gas furnace as backup is worth a conversation. We cover it on our <a href="/pages/cooling.html">cooling page</a> and our <a href="/pages/ductless.html">ductless page</a>. Rebates and incentive programs change regularly, so ask us about what applies at the time you replace.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="service-area-section">
-    <div class="container">
-      <div class="area-layout">
-        <div>
-          <div class="section-header fade-in">
-            <span class="section-label">Where We Work</span>
-            <h2>Furnace Service Across Ottawa & Surrounding Areas</h2>
-          </div>
-          <div class="area-cities">
-            <span class="area-city"><i class="fas fa-map-pin"></i> Ottawa</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Orléans</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Kanata</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Nepean</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Barrhaven</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Stittsville</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Gloucester</span>
-            <span class="area-city"><i class="fas fa-map-pin"></i> Manotick</span>
-          </div>
-        </div>
-        <div class="area-map fade-in">
-          <img src="/assets/images/OTTAWA-MAP.webp" alt="Furnace service area Ottawa">
-        </div>
-      </div>
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">The Process</span>
+      <h2>What a furnace replacement involves</h2>
+      <ol>
+        <li><strong>Home visit and heat-loss calculation.</strong> We look at the house, the existing equipment, the ductwork and the venting, and size the furnace from the numbers.</li>
+        <li><strong>Written quote.</strong> You get the price, the model, what is included and the warranty, so you can compare like with like.</li>
+        <li><strong>Removal and installation.</strong> The old furnace is disconnected and removed, the new one is set, and the gas, venting, condensate and electrical connections are made.</li>
+        <li><strong>Testing.</strong> Gas connections are leak-tested, combustion is measured, airflow and safety controls are checked.</li>
+        <li><strong>Walk-through.</strong> We show you the filter, the shut-offs and the thermostat settings, and leave you the warranty paperwork.</li>
+      </ol>
+      <p>Gas furnace work in Ontario must be done by a licensed gas technician working for a TSSA-registered contractor. You can verify any contractor on the TSSA's online lookup before you hire. Many furnace replacements are done within a day, though a job with new venting, ductwork changes or a combined water heater swap may take longer.</p>
+
+      <h2 style="margin-top:2.5rem;">Keeping a furnace running well</h2>
+      <ul>
+        <li><strong>Change the filter</strong> every one to three months during the heating season. A clogged filter is the most common cause of overheating and shutdowns.</li>
+        <li><strong>Book a tune-up every fall.</strong> A tune-up catches worn parts before the first cold snap and keeps the heat exchanger and burners clean.</li>
+        <li><strong>Keep the vent terminations clear.</strong> On a high-efficiency furnace, snow or ice blocking the intake or exhaust pipes outside will shut it off.</li>
+        <li><strong>Keep CO alarms working</strong> on every level and near bedrooms.</li>
+      </ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <div class="cta-band">
-    <div class="container">
-      <h2>Don't Wait for the Cold to Hit</h2>
-      <p>Book your furnace tune-up or get a free quote on a new system today.</p>
-      <div class="cta-btns">
-        <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book Service</a>
-        <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i
-            class="fas fa-phone"></i> (613) 422-2939</a>
+{% include "faq.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <h2>Related services</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/pages/heating.html"><strong>Heating Overview</strong>Furnaces, heat pumps and your options. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/pages/cooling.html"><strong>Central Air Conditioning</strong>Replace both systems together. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/pages/hrv.html"><strong>HRV and Air Quality</strong>Fresh air for tight, modern homes. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/pages/water-heater-repair.html"><strong>Water Heater Repair</strong>Get both appliances checked on one visit. <span>Read more &rarr;</span></a>
       </div>
     </div>
   </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Need Furnace Repair or Replacement?</h2>
+    <p>Licensed gas technicians, honest advice and a written quote before work starts.</p>
+    <div class="cta-btns">
+      <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book Service</a>
+      <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i class="fas fa-phone"></i> (613) 422-2939</a>
+    </div>
+  </div>
+</div>
