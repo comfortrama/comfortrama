@@ -1,153 +1,144 @@
 ---
 layout: "base.njk"
-title: "HVAC Service Barrhaven | Furnace, AC & Gas | Comfortrama (613) 422-2939"
-description: "Heating, cooling, gas lines & water heater service in Barrhaven, Ottawa. Licensed technician. Furnace installation, AC repair, ductless & more. Call (613) 422-2939."
+title: "Furnace, AC & Water Heater Service in Barrhaven | Comfortrama"
+description: "Furnace repair, AC and water heater service in Barrhaven, Ottawa. Tank, tankless and rental heaters, licensed gas technicians and written quotes. (613) 422-2939"
 permalink: "/locations/barrhaven.html"
-pageCss: ["locations.css"]
+pageCss: ["article.css", "conversion.css"]
+callBar: true
+lastmod: 2026-12-12
+hero:
+  label: "Barrhaven HVAC Service"
+  h1: "Furnace, AC & Water Heater Service in Barrhaven"
+  text: "From Chapman Mills to Half Moon Bay, Comfortrama repairs and replaces furnaces, air conditioners and water heaters for Barrhaven homes. Licensed gas technicians, honest advice and a written price before work starts."
+  cta: "Get My Quote"
+  issues:
+    - "No heat or not enough heat"
+    - "No hot water"
+    - "Air conditioner not cooling"
+    - "Replace my furnace or water heater"
+    - "Annual tune-up"
+    - "Something else"
+  crumbs:
+    - { name: "Home", url: "/" }
+    - { name: "Services", url: "/pages/services.html" }
+    - { name: "Barrhaven" }
+serviceName: "HVAC, Furnace and Water Heater Service in Barrhaven"
+serviceType: "HVAC contractor"
+breadcrumbs:
+  - { name: "Home", url: "/" }
+  - { name: "Services", url: "/pages/services.html" }
+  - { name: "Barrhaven", url: "/locations/barrhaven.html" }
+faqHeading: "Questions About Service in Barrhaven"
+faqs:
+  - q: "Do you service all of Barrhaven?"
+    a: "Yes. We serve all of Barrhaven, including Chapman Mills, Half Moon Bay, Stonebridge, Longfields, Heartwood, Cedarhill and Barrhaven Village, as well as the rest of Ottawa. Call (613) 422-2939 or send a quote request."
+  - q: "Can you replace my rental water heater?"
+    a: "Yes. We can go over the buyout or removal process with you and replace it with an owned tank or tankless unit. Ask your rental company for the buyout price in writing first so you can compare real numbers."
+  - q: "How long should a furnace last in a Barrhaven home?"
+    a: "Typically 15 to 20 years for a gas furnace that is maintained. If yours was installed when the house was built in the early 2000s, it is near the end of that range, and it makes sense to get it inspected and plan ahead."
+  - q: "Why is one room in my two-storey house always cold?"
+    a: "Usually airflow, not the furnace's size. Causes include undersized or leaky ducts, closed or blocked registers, an air return in the wrong place or a single-speed blower that cycles hard and fast. A variable-speed blower and a duct check often help more than a bigger furnace."
+  - q: "Do I need to service my HRV?"
+    a: "Yes. Follow the manufacturer's schedule: filters are usually cleaned every few months and the core once or twice a year, and the unit should be checked annually. A clogged HRV reduces fresh air and can raise indoor humidity."
+  - q: "Are you licensed to do gas work?"
+    a: "Yes. Gas appliance work in Ontario is regulated by the TSSA, and our work is done by licensed gas technicians. You can verify any contractor on the TSSA's online lookup."
 ---
-<section class="page-hero" style="background:linear-gradient(120deg,#0c1d50 0%,#1a3a8f 50%,#2d56cc 100%);">
-    <div class="container">
-      <div class="page-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <i class="fas fa-chevron-right"></i>
-          <a href="/pages/services.html">Services</a>
-          <i class="fas fa-chevron-right"></i>
-          <span>Barrhaven</span>
-        </div>
-        <span class="section-label" style="color:rgba(255,255,255,.7);">HVAC Service in Barrhaven</span>
-        <h1>Heating, Cooling & Gas Services in Barrhaven</h1>
-        <p>Comfortrama serves Barrhaven families with expert furnace, AC, ductless, water heater, and gas line services.
-          Fast response — right in your community.</p>
-        <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
-          <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Service</a>
-          <a href="tel:6134222939" class="btn btn-white"><i class="fas fa-phone"></i> (613) 422-2939</a>
-        </div>
-      </div>
-    </div>
-  </section>
+{% include "service-hero.njk" %}
 
-  <section style="padding:3rem 0;background:white;">
-    <div class="container">
-      <div style="max-width:780px;margin:0 auto;text-align:center;" class="fade-in">
-        <span class="section-label">Barrhaven, Ottawa South</span>
-        <h2>Your Local HVAC Experts in Barrhaven</h2>
-        <p style="margin-top:.75rem;font-size:1.05rem;">Barrhaven is one of Ottawa's most vibrant suburban communities,
-          and many of its homes are in the sweet spot for HVAC upgrades. From first-time furnace replacements in Chapman
-          Mills to new central AC in Half Moon Bay, Comfortrama handles it all with speed and honesty.</p>
-      </div>
-    </div>
-  </section>
-
-  
-  <section style="padding:1rem 0 3.5rem;background:white;">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">What We Do in Barrhaven</span>
-        <h2>All HVAC & Gas Services Available</h2>
-      </div>
-      <div class="loc-services-grid">
-        <a href="/pages/furnace.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#e85d04,#f48c06);"><i
-              class="fas fa-fire"></i></div>
-          <div>
-            <h3>Furnace Installation & Repair</h3>
-            <p>High-efficiency installs, emergency repair, and annual tune-ups.</p>
-          </div>
-        </a>
-        <a href="/pages/cooling.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#0c1d50,#1a5fa0);"><i
-              class="fas fa-snowflake"></i></div>
-          <div>
-            <h3>Central Air Conditioning</h3>
-            <p>AC installation, replacement, and seasonal tune-ups.</p>
-          </div>
-        </a>
-        <a href="/pages/ductless.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#0e3872,#2271b1);"><i
-              class="fas fa-wind"></i></div>
-          <div>
-            <h3>Ductless Mini-Splits</h3>
-            <p>Single and multi-zone heating & cooling — no ducts needed.</p>
-          </div>
-        </a>
-        <a href="/pages/tankless-water-heater.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#0a2240,#2271b1);"><i
-              class="fas fa-bolt"></i></div>
-          <div>
-            <h3>Tankless Water Heaters</h3>
-            <p>On-demand hot water — installation, repair & annual descaling.</p>
-          </div>
-        </a>
-        <a href="/pages/water-heater.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#1a4a7a,#3a80c4);"><i
-              class="fas fa-tint"></i></div>
-          <div>
-            <h3>Tank Water Heaters</h3>
-            <p>Fast installation and replacement. Same and next-day available.</p>
-          </div>
-        </a>
-        <a href="/pages/gas-lines.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#1a1a2e,#3d3d5c);"><i
-              class="fas fa-wrench"></i></div>
-          <div>
-            <h3>Gas Line Installation</h3>
-            <p>Appliance hookups, extensions, leak repair. TSSA compliant.</p>
-          </div>
-        </a>
-        <a href="/pages/hrv.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#0d3b2e,#229a72);"><i
-              class="fas fa-leaf"></i></div>
-          <div>
-            <h3>HRV & Air Quality</h3>
-            <p>HRV installation, annual cleaning, and repair.</p>
-          </div>
-        </a>
-        <a href="/pages/fireplace-gas.html" class="loc-service-card fade-in">
-          <div class="loc-service-icon" style="background:linear-gradient(135deg,#7a2e0a,#c45a1a);"><i
-              class="fas fa-fire-alt"></i></div>
-          <div>
-            <h3>Fireplaces & BBQ Lines</h3>
-            <p>Gas fireplace install, service, and permanent BBQ gas lines.</p>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <div class="stats-strip">
-    <div class="container">
-      <div class="stats-row">
-        <div class="stat-item fade-in">
-          <div class="stat-num">15<span>+</span></div>
-          <div class="stat-label">Years in Ottawa</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">500<span>+</span></div>
-          <div class="stat-label">Happy Clients</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">5<span>★</span></div>
-          <div class="stat-label">Google Rating</div>
-        </div>
-        <div class="stat-item fade-in">
-          <div class="stat-num">24<span>h</span></div>
-          <div class="stat-label">Response Time</div>
-        </div>
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Barrhaven, Ottawa</span>
+      <h2>HVAC and water heater service for Barrhaven homes</h2>
+      <p>Barrhaven grew fast, and most of its homes were built within the same few decades. That means a lot of houses are now reaching the age when the original furnace, air conditioner and water heater are due for attention at the same time. We help homeowners decide what to repair, what to replace and what can safely wait.</p>
+      <p>We service furnaces, central air, HRVs, tank and tankless water heaters, and gas lines across Barrhaven, including townhomes and condos with tight mechanical rooms.</p>
+      <div class="quick-answer">
+        <strong>Before you call</strong>
+        If your Barrhaven home is around 15 to 20 years old, check the age of the furnace, air conditioner and water heater now. Replacing them in a planned way costs less and is less stressful than doing it during a January breakdown.
       </div>
     </div>
   </div>
+</section>
 
-  
-  <section style="padding:3.5rem 0;background:#f7f9fc;">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">Neighbourhoods</span>
-        <h2>Neighbourhoods We Serve in Barrhaven</h2>
-        <p style="max-width:600px;margin:.5rem auto 0;color:#5a6a7e;">We cover all of Barrhaven and its surrounding
-          communities — fast response, no extra travel fees.</p>
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Furnaces</span>
+      <h2>The first generation of Barrhaven furnaces is reaching the end of its life</h2>
+      <p>A furnace installed when a home was built in the early 2000s is now close to or past the 15 to 20 year range that most gas furnaces reach. Builder-grade units are chosen on price, so they often lack the variable-speed blower and staged heat that newer models offer. When one of them needs a major repair such as a heat exchanger or control board, replacement is usually the better value.</p>
+      <p>A replacement is also a chance to improve comfort. A variable-speed, two-stage or modulating furnace runs longer at lower output, which evens out temperatures between floors, a common complaint in two-storey homes with a bedroom that is always colder than the rest. See our <a href="/pages/furnace.html">furnace page</a> for how we size and choose a replacement.</p>
+    </div>
+  </div>
+</section>
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Water heaters</span>
+      <h2>Tank, tankless and rental water heaters in Barrhaven</h2>
+      <p>Many newer Ontario homes were sold with a rental water heater, and Barrhaven is no exception. If you rent yours, you can usually have it replaced by the rental company, buy it out, or replace it with a unit you own. The right choice depends on the buyout amount, the heater's age and what you pay each month. Ask the rental company for the buyout price in writing so you can compare it to a new installed unit. Our <a href="/pages/water-heating.html">water heater guide</a> explains the rental contract rules in Ontario.</p>
+      <p>If you own a tank that is leaking, will not heat or keeps losing its pilot, our <a href="/pages/water-heater-repair.html">water heater repair page</a> covers what is repairable and what is not. If you are replacing it, we can discuss a standard tank, a power-vent model for a basement without a chimney, or a <a href="/pages/tankless-water-heater.html">tankless water heater</a> for larger families that run out of hot water.</p>
+    </div>
+  </div>
+</section>
+
+{% set ctaTitle = "Need service in Barrhaven?" %}{% set ctaText = "Tell us what is going on and we will call you to arrange a visit." %}
+{% include "inline-cta.njk" %}
+
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Air conditioning and ventilation</span>
+      <h2>Central air and HRV maintenance in tighter, newer homes</h2>
+      <p>Newer homes are built tighter than older ones, so they rely on mechanical ventilation, typically an HRV, to bring in fresh air and exhaust stale air. A neglected HRV with a clogged core or filters moves less air and can leave a house feeling stuffy or humid. See our <a href="/pages/hrv.html">HRV page</a> for service and repair.</p>
+      <p>Central air conditioners installed in the early 2000s are also reaching the end of their life. When we quote a replacement, we look at the furnace and coil together, since replacing both at once often makes sense and a modern <a href="/pages/cooling.html">air conditioner or heat pump</a> pairs best with a variable-speed furnace.</p>
+    </div>
+  </div>
+</section>
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Townhomes and condos</span>
+      <h2>Working in tight mechanical rooms</h2>
+      <p>Townhomes and condos often have small furnace closets and limited venting options. We plan the venting route, the condensate drain and the clearances before quoting, and check condo corporation requirements where they apply.</p>
+    </div>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+    <div class="service-type-card">
+      <div>
+        <span class="section-label">What We Do in Barrhaven</span>
+        <h2>Services available in Barrhaven</h2>
+        <ul class="service-list">
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/furnace.html">Furnace repair, replacement and tune-ups</a></li>
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/cooling.html">Central air conditioning</a></li>
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/ductless.html">Ductless mini-splits and heat pumps</a></li>
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/water-heater-repair.html">Water heater repair</a> and <a href="/pages/water-heater.html">replacement</a></li>
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/tankless-water-heater.html">Tankless water heaters</a></li>
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/hrv.html">HRV and air quality</a></li>
+          <li><i class="fas fa-check-circle"></i> <a href="/pages/gas-lines.html">Gas lines</a> and <a href="/pages/fireplace-gas.html">gas fireplaces</a></li>
+        </ul>
+        <div class="type-btns">
+          <a href="/#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Service</a>
+          <a href="tel:6134222939" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Us</a>
+        </div>
       </div>
-      <div class="area-cities" style="margin-top:1.5rem;justify-content:center;">
+      <div class="service-type-img">
+        <img src="/assets/images/ottawa-neighbourhood.png" alt="Newer residential street in an Ottawa suburb served by Comfortrama" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="article-section alt">
+  <div class="container">
+    <div class="article-narrow">
+      <span class="section-label">Areas We Serve</span>
+      <h2>Neighbourhoods we serve in Barrhaven</h2>
+      <div class="area-cities" style="margin-top:1rem;">
         <span class="area-city"><i class="fas fa-map-pin"></i> Chapman Mills</span>
         <span class="area-city"><i class="fas fa-map-pin"></i> Half Moon Bay</span>
         <span class="area-city"><i class="fas fa-map-pin"></i> Stonebridge</span>
@@ -156,69 +147,34 @@ pageCss: ["locations.css"]
         <span class="area-city"><i class="fas fa-map-pin"></i> Cedarhill</span>
         <span class="area-city"><i class="fas fa-map-pin"></i> Barrhaven Village</span>
       </div>
+      <p style="margin-top:1rem;">We also serve every other part of Ottawa.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  
-  <section class="faq-section">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">FAQ</span>
-        <h2>Questions About Service in Barrhaven</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q">Do you charge extra to come to Barrhaven? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">No. Barrhaven is part of our regular service area. There are no extra travel fees — you get
-            the same upfront pricing as any Ottawa customer.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">How quickly can you get to Barrhaven? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">For most service calls, we can be there same day or next day. For urgent no-heat or
-            no-hot-water situations, call us directly at (613) 422-2939 and we'll prioritize your call.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">What HVAC services do you offer in Barrhaven? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">All of them — furnace installation and repair, central AC, ductless mini-splits, tankless
-            and tank water heaters, HRV service, gas line work, fireplace hookups, and BBQ gas lines. One company for
-            everything.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Are you licensed to do gas work in Barrhaven? <i class="fas fa-plus"></i></button>
-          <div class="faq-a">Yes. Our technician holds a gas technician licence and all work is performed to TSSA standards.
-            We're fully insured and compliant for all gas and HVAC work across Ontario.</div>
-        </div>
-      </div>
-    </div>
-  </section>
+{% include "faq.njk" %}
 
-  
-  <section style="padding:3rem 0;background:#f7f9fc;">
-    <div class="container">
-      <div class="section-header center fade-in">
-        <span class="section-label">Also Serving</span>
-        <h2>We Serve All of Ottawa & Surrounding Areas</h2>
-      </div>
-      <ul class="other-locations-list" style="justify-content:center;">
-        <li><a href="/locations/ottawa.html"><i class="fas fa-map-pin"></i> Ottawa</a></li>
-        <li><a href="/locations/orleans.html"><i class="fas fa-map-pin"></i> Orléans</a></li>
-        <li><a href="/locations/kanata.html"><i class="fas fa-map-pin"></i> Kanata</a></li>
-        <li><a href="/locations/nepean.html"><i class="fas fa-map-pin"></i> Nepean</a></li>
-        <li><a href="/locations/stittsville.html"><i class="fas fa-map-pin"></i> Stittsville</a></li>
-        <li><a href="/locations/gloucester.html"><i class="fas fa-map-pin"></i> Gloucester</a></li>
-        <li><a href="/locations/manotick.html"><i class="fas fa-map-pin"></i> Manotick</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <div class="cta-band">
-    <div class="container">
-      <h2>Need HVAC Service in Barrhaven?</h2>
-      <p>Book online or call us — fast response, upfront pricing, no surprises.</p>
-      <div class="cta-btns">
-        <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book Service</a>
-        <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i
-            class="fas fa-phone"></i> (613) 422-2939</a>
+<section class="article-section">
+  <div class="container">
+    <div class="article-narrow">
+      <h2>Nearby service areas</h2>
+      <div class="related-grid">
+        <a class="related-card" href="/locations/nepean.html"><strong>Nepean</strong>HVAC and water heater service in Nepean. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/locations/manotick.html"><strong>Manotick</strong>HVAC and water heater service in Manotick. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/locations/stittsville.html"><strong>Stittsville</strong>HVAC and water heater service in Stittsville. <span>Read more &rarr;</span></a>
+        <a class="related-card" href="/locations/ottawa.html"><strong>Ottawa</strong>HVAC and water heater service in Ottawa. <span>Read more &rarr;</span></a>
       </div>
     </div>
   </div>
+</section>
+
+<div class="cta-band">
+  <div class="container">
+    <h2>Need HVAC or Water Heater Service in Barrhaven?</h2>
+    <p>Licensed gas technicians, honest advice and a written quote before work starts.</p>
+    <div class="cta-btns">
+      <a href="/#contact" class="btn btn-white"><i class="fas fa-calendar-check"></i> Book Service</a>
+      <a href="tel:6134222939" class="btn btn-secondary" style="border-color:white;color:white;"><i class="fas fa-phone"></i> (613) 422-2939</a>
+    </div>
+  </div>
+</div>
