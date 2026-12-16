@@ -11,21 +11,35 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-  <!-- Google Ads tag — fires on page load as backup conversion signal -->
+  <!-- Google Ads tag + form lead conversion -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17993415445"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'AW-17993415445');
-    // Backup GA4 key event in case the form page tag didn't fire
-    gtag('event', 'generate_lead');
-    // Google Ads conversion — replace CONVERSION_LABEL with your label
-    gtag('event', 'conversion', {
-      'send_to': 'AW-17993415445/CONVERSION_LABEL',
-      'value': 1.0,
-      'currency': 'CAD'
+    // Call forwarding number (counts calls from website visitors who came from ads)
+    gtag('config', 'AW-17993415445/naMCCJ2Vts0dEJX29oND', {
+      'phone_conversion_number': '6134222939'
     });
+
+    // Form lead conversion — fires once per browser session (refresh won't double count)
+    try {
+      if (!sessionStorage.getItem('lead_conversion_sent')) {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17993415445/OtT-CLyEts0dEJX29oND',
+          'value': 1.0,
+          'currency': 'CAD'
+        });
+        sessionStorage.setItem('lead_conversion_sent', '1');
+      }
+    } catch (e) {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-17993415445/OtT-CLyEts0dEJX29oND',
+        'value': 1.0,
+        'currency': 'CAD'
+      });
+    }
   </script>
 
   <style>
@@ -94,7 +108,7 @@
 <body>
 
   <div class="top-bar">
-    Licensed Gas Technician &nbsp;·&nbsp; Serving All of Ottawa &nbsp;·&nbsp;
+    Licensed Technician &nbsp;·&nbsp; Serving All of Ottawa &nbsp;·&nbsp;
     <a href="tel:6134222939">(613) 422-2939</a>
   </div>
 
@@ -178,7 +192,7 @@
         <a href="pages/heating.html">Heating</a>
         <a href="mailto:comfortrama@gmail.com">comfortrama@gmail.com</a>
       </div>
-      <p>© 2025 Comfortrama Heating & Cooling · Ottawa, ON · Licensed Gas Technician</p>
+      <p>© 2025 Comfortrama Heating & Cooling · Ottawa, ON · Licensed Technician</p>
     </div>
   </footer>
 
